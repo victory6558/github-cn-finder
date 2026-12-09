@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://victory6558.github.io/github-cn-finder/sitemap.xml

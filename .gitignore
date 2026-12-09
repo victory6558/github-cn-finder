@@ -1,0 +1,70 @@
+# IDE 与本地辅助文件（不推送到 GitHub 线上仓库）
+.trae/
+.trae-html-share-packages/
+.screenshots/
+support/
+serve.ps1
+_chunk.js
+__pycache__/
+*.pyc
+_c.txt
+_shots/
+.shots/
+.pylibs/
+.tmp-pip/
+.tmp-pw/
+
+# 极空间（syncthing 内核）客户端在本目录生成的标记文件，不属于项目内容
+.stignore
+.stfolder/
+
+# 小红书小工具构建 Skill（第三方下载物，不入库）
+.skill/
+
+_archive/
+
+.tmp-*
+
+# 极空间版本库目录
+.stversions/
+
+# 极空间/Syncthing 冲突副本（两端同时改同一文件时生成）
+*.sync-conflict-*
+
+# 整个 content/ 是运营工作目录（笔记文案、封面图、Skill 源文件、数据记录、发布说明、生图生视频产物），
+# 一律不进仓库。站点页面与图片都在仓库根目录，没有任何页面依赖 content/。
+# 目录级排除 = 以后往里丢什么都不会被 git 收进来。靠极空间在两台间同步。
+/content/
+
+# MemSearch 记忆库（本机/个人数据）
+.memsearch/
+
+# 交接文档（含本机路径与运营底稿，不随站点公开发布；靠极空间在两台间同步）
+/当前进行中.md
+/DSH交接手册.md
+
+# 密钥：脚本支持从文件读 API Key，别让它进仓库
+*.key
+*-key.txt
+.env
+.env.*
+
+
+dist/
+
+# 桌面版源码（exe 相关，不随站点发布）
+desktop/
+
+# 参考项目源码（别人写的，只作学习用，不发布）
+GitHub-Release-Downloader-Source-*/
+
+# 私有：本机日志与协同文档（不发布到站点）
+debug.log
+两台电脑协同工作方案-通用版.md
+同步方案与回家操作手册-2026-11-24.md
+回家-挪仓库.ps1
+收尾清理.ps1
+*.log
+
+# 工作区说明（本机用，不发布到站点）
+AGENTS.md

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>装机必备：新电脑先装这 10 个 - 八级甲的GitHub中文站</title>
+<meta name="description" content="Windows 新机必备的 10 个开源工具：截图录屏、压缩解压、PDF 阅读、下载、密码管理、跨设备传文件、命令行装软件，全部免费无广告。">
+<link rel="canonical" href="https://victory6558.github.io/github-cn-finder/c/zhuangji.html">
+<link rel="icon" href="https://victory6558.github.io/github-cn-finder/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--text:#f5f5f7;--text2:#98989d;--border:rgba(255,255,255,.12);--accent:#0a84ff;--star:#ffd60a;--fill:rgba(120,120,128,.28);--hairline:rgba(255,255,255,.09);--nav:rgba(0,0,0,.72)}
+/* 苹果设计层 v2.0：子页没有主题开关，跟随系统偏好 */
+@media (prefers-color-scheme: light){:root{--bg:#f5f5f7;--card:#fff;--card2:#fafafc;--text:#1d1d1f;--text2:#6e6e73;--border:rgba(0,0,0,.10);--accent:#0071e3;--star:#ff9500;--fill:rgba(120,120,128,.14);--hairline:rgba(0,0,0,.07);--nav:rgba(255,255,255,.72)}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;padding:0 0 40px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-head{background:var(--card);border-bottom:1px solid var(--border);padding:12px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:10}
+.site-head .logo{font-weight:700;font-size:15px}
+.site-head .back{margin-left:auto;font-size:13px;color:var(--text2)}
+.container{max-width:760px;margin:0 auto;padding:24px 16px}
+h1{font-size:24px;line-height:1.4;margin-bottom:4px}
+h1 .en{color:var(--text2);font-size:14px;font-weight:400}
+.meta-row{color:var(--text2);font-size:13px;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.meta-row .tag{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:2px 10px}
+.meta-row .star{color:var(--star)}
+.desc{font-size:15px;margin:0 0 18px}
+.detail{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;font-size:13.5px;white-space:pre-wrap;margin-bottom:18px}
+.detail-tip{font-size:12px;color:var(--text2);margin-top:8px;padding-top:6px;border-top:1px dashed var(--border)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;padding:10px 18px;border-radius:10px;font-size:14px}
+.btn.ghost{background:var(--card);color:var(--accent);border:1px solid var(--accent)}
+.foot-note{font-size:12px;color:var(--text2);border-top:1px dashed var(--border);padding-top:12px;margin-top:24px}
+footer{text-align:center;font-size:12px;color:var(--text2);margin-top:32px}
+.list-item{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed var(--border)}
+.list-item .nm{font-weight:600;font-size:14.5px}
+.list-item .ds{color:var(--text2);font-size:13px;flex:1}
+.list-item .st{color:var(--star);font-size:12px;white-space:nowrap}
+.related{margin:22px 0 4px;border-top:1px dashed var(--border);padding-top:16px}
+.related h2{font-size:16px;margin-bottom:8px}
+.related .list-item{padding:7px 0}
+.related-more{display:inline-block;margin-top:8px;font-size:13px}
+/* v1.33.3：搜索落地页的回站入口——从搜索引擎进来的人只看一页就走 */
+/* v1.38.3：项目数据块（服务端渲染，爬虫也能看到真实数字） */
+.stats{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:0 0 18px}
+.stats h2{font-size:15px;margin:0 0 12px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 8px}
+.stat-grid>div{text-align:center}
+.stat-grid b{display:block;font-size:16px;color:var(--text);font-weight:700}
+.stat-grid span{font-size:11.5px;color:var(--text2)}
+.stats .note{font-size:11.5px;color:var(--text2);margin:12px 0 0;line-height:1.6}
+.site-promo{margin:22px 0 6px;padding:14px 16px;background:var(--card);border:1px solid var(--border);
+  border-left:3px solid var(--accent);border-radius:10px}
+.site-promo .sp-title{font-size:14.5px;font-weight:700;margin-bottom:6px}
+.site-promo .sp-desc{font-size:13px;color:var(--text2);line-height:1.7;margin-bottom:10px}
+.site-promo .sp-links{display:flex;flex-wrap:wrap;gap:8px}
+.site-promo .sp-btn{font-size:13px;padding:7px 12px;border-radius:999px;text-decoration:none;
+  background:var(--accent);color:#fff;white-space:nowrap}
+.site-promo .sp-btn.ghost{background:#21262d;color:var(--text);border:1px solid var(--border)}
+.docs{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin:18px 0}
+.docs h2{font-size:16px;margin-bottom:10px}
+.docs .blk{margin-bottom:12px}
+.docs .blk:last-of-type{margin-bottom:0}
+.docs .lbl{font-size:12px;color:var(--text2);font-weight:600;margin-bottom:4px}
+.docs p{font-size:13.5px}
+.docs ul,.docs ol{padding-left:20px;font-size:13.5px}
+.docs li{margin:3px 0}
+.docs code{background:#1f2630;border:1px solid var(--border);border-radius:5px;padding:1px 6px;font-family:Consolas,Monaco,monospace;font-size:12.5px;color:#7ee787}
+.docs .foot{font-size:12px;color:var(--text2);border-top:1px dashed var(--border);padding-top:8px;margin-top:8px}
+/* ---------- 苹果设计层 v2.0（覆盖上面所有组件，不动类名） ---------- */
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;letter-spacing:-.011em;line-height:1.65;padding:0 0 48px;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Segoe UI Variable Text","Segoe UI","Microsoft YaHei",sans-serif}
+.site-head{background:var(--nav);border-bottom:.5px solid var(--hairline);
+  -webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);padding:12px 20px}
+.site-head .logo{font-weight:600;font-size:15px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.site-head .logo-img{width:24px;height:24px;object-fit:contain;display:block;flex:0 0 auto}
+.site-head .back{font-size:13px;color:var(--accent)}
+.container{max-width:720px;padding:28px 20px}
+h1{font-size:27px;line-height:1.25;font-weight:700;letter-spacing:-.032em;margin-bottom:6px}
+h1 .en{font-size:13.5px;font-weight:400;color:var(--text2);letter-spacing:0}
+.meta-row{font-size:12.5px;gap:8px;margin:10px 0 20px}
+.meta-row .tag{background:var(--fill);border:none;border-radius:999px;padding:4px 11px;font-weight:500}
+.desc{font-size:15.5px;line-height:1.7;margin:0 0 22px;letter-spacing:-.005em}
+.detail{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:18px 20px;font-size:14px;line-height:1.75}
+.detail-tip{border-top:.5px solid var(--hairline);padding-top:10px;margin-top:12px;font-size:12px}
+.btn{background:var(--accent);color:#fff;border-radius:14px;padding:11px 20px;font-size:14px;font-weight:600;letter-spacing:-.01em}
+.btn.ghost{background:var(--fill);color:var(--text);border:none}
+.btn:active{opacity:.75}
+.foot-note{border-top:.5px solid var(--hairline);padding-top:14px;margin-top:28px;font-size:12px}
+.list-item{border-bottom:.5px solid var(--hairline);padding:12px 0;gap:12px}
+.list-item .nm{font-size:14.5px;font-weight:600;letter-spacing:-.015em}
+.list-item .ds{font-size:13px;line-height:1.55}
+.list-item .st{font-size:12px;font-weight:500}
+.related{border-top:.5px solid var(--hairline);padding-top:18px;margin:26px 0 4px}
+.related h2{font-size:16px;font-weight:600;letter-spacing:-.02em}
+.stats{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:16px 18px;margin:0 0 20px}
+.stats h2{font-size:14px;font-weight:600;letter-spacing:-.01em;margin-bottom:14px}
+.stat-grid b{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.stat-grid span{font-size:11.5px}
+.site-promo{background:var(--card);border:.5px solid var(--hairline);border-left-width:.5px;border-radius:18px;padding:16px 18px;margin:24px 0 6px}
+.site-promo .sp-title{font-size:14.5px;font-weight:600;letter-spacing:-.015em}
+.site-promo .sp-btn{background:var(--accent);border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:500}
+.site-promo .sp-btn.ghost{background:var(--fill);color:var(--text);border:none}
+.docs{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:18px 20px}
+.docs h2{font-size:15.5px;font-weight:600;letter-spacing:-.02em}
+.docs code{background:var(--fill);border:none;border-radius:7px;color:var(--text);font-size:12.5px;padding:2px 7px}
+.foot-note,.detail-tip,.related,.docs .foot{border-style:solid;border-width:.5px 0 0 0}
+footer{font-size:12px;color:var(--text2);margin-top:36px}
+
+.cards{display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0}
+.c-item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.c-item .h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.c-item .zh{font-size:15px;font-weight:600;color:var(--text)}
+.c-item .repo{font-size:12px;color:var(--text2)}
+.c-item .st{margin-left:auto;color:var(--star);font-size:12px}
+.c-item .d{font-size:13px;color:var(--text2);margin-top:6px;line-height:1.6}
+.c-item a{color:inherit;text-decoration:none}
+.c-item:hover{border-color:var(--accent)}
+.intro{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:8px;padding:12px 14px;font-size:13.5px;line-height:1.7;margin:14px 0}
+.note{font-size:12px;color:var(--text2);margin-top:10px}
+.coll-grid{display:grid;grid-template-columns:1fr;gap:12px;margin:18px 0}
+.coll-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--text)}
+.coll-card:hover{border-color:var(--accent)}
+.coll-card h2{font-size:16px;margin:0 0 4px}
+.coll-card p{font-size:12.5px;color:var(--text2);margin:0;line-height:1.6}
+.issue{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 14px;margin:10px 0}
+.issue a{color:var(--accent);text-decoration:none}
+.issue .date{color:var(--text2);font-size:12px;margin-left:8px}
+ol.rank{padding-left:22px;font-size:13.5px;line-height:1.9}
+ol.rank .st{color:var(--star)}
+.delta{color:#3fb950;font-weight:600}
+nav.sub{margin:18px 0 0;font-size:13px}
+nav.sub a{color:var(--accent);text-decoration:none;margin-right:14px}
+
+</style>
+</head>
+<body>
+<header class="site-head"><span class="logo"><img class="logo-img" src="../logo-mark.png" alt="">八级甲的GitHub中文站</span><a class="back" href="../index.html">← 返回首页</a></header>
+<main class="container">
+<h1>装机必备：新电脑先装这 10 个</h1>
+<div class="intro"><b>重装系统、换了新电脑，照着装一遍就够用</b><br>Windows 新机必备的 10 个开源工具：截图录屏、压缩解压、PDF 阅读、下载、密码管理、跨设备传文件、命令行装软件，全部免费无广告。<div class="note">💡 按「装完立刻能用」排序，不需要折腾配置。</div></div>
+<div class="cards"><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/microsoft-PowerToys.html">PowerToys 效率工具</a><span class="repo">microsoft/PowerToys</span><span class="st">⭐ 140,019</span></div><div class="d">微软官方 Windows 增强工具包，截图取色一键搞定</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/ShareX-ShareX.html">ShareX 截图录屏</a><span class="repo">ShareX/ShareX</span><span class="st">⭐ 40,448</span></div><div class="d">Windows 最强的截图与屏幕录制分享工具</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/M2Team-NanaZip.html">NanaZip 压缩工具</a><span class="repo">M2Team/NanaZip</span><span class="st">⭐ 16,013</span></div><div class="d">国产开源的 Windows 文件压缩工具</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/sumatrapdfreader-sumatrapdf.html">SumatraPDF 阅读器</a><span class="repo">sumatrapdfreader/sumatrapdf</span><span class="st">⭐ 17,859</span></div><div class="d">秒开 PDF 阅读器，轻巧不占内存</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/localsend-localsend.html">LocalSend 局域网传文件</a><span class="repo">localsend/localsend</span><span class="st">⭐ 95,952</span></div><div class="d">局域网免流量跨设备传文件，苹果安卓电脑互通</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/qBittorrent-qBittorrent.html">qBittorrent 下载器</a><span class="repo">qBittorrent/qBittorrent</span><span class="st">⭐ 41,154</span></div><div class="d">功能强大的开源 BT 下载工具，干净无广告</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/videolan-vlc.html">VLC 万能播放器</a><span class="repo">videolan/vlc</span><span class="st">⭐ 20,244</span></div><div class="d">万能视频播放器，几乎能播所有格式</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/keepassxreboot-keepassxc.html">KeePassXC 密码库</a><span class="repo">keepassxreboot/keepassxc</span><span class="st">⭐ 29,525</span></div><div class="d">开源密码保险库，所有账号密码一把锁</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/NickeManarin-ScreenToGif.html">ScreenToGif 录屏转GIF</a><span class="repo">NickeManarin/ScreenToGif</span><span class="st">⭐ 27,857</span></div><div class="d">开源录屏与 GIF 制作工具</div></div><div class="c-item"><div class="h"><a class="zh" href="https://victory6558.github.io/github-cn-finder/p/ScoopInstaller-Scoop.html">Scoop 安装器</a><span class="repo">ScoopInstaller/Scoop</span><span class="st">⭐ 24,771</span></div><div class="d">Windows 命令行装软件，一行命令安装卸载</div></div></div>
+<nav class="sub"><a href="../c/index.html">← 全部合辑</a><a href="../index.html">回首页</a></nav>
+</main>
+</body>
+</html>

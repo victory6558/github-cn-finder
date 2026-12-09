@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 年度精选 - 八级甲的GitHub中文站</title>
+<meta name="description" content="20 个今年最值得中文用户知道的开源项目">
+<link rel="canonical" href="https://victory6558.github.io/github-cn-finder/annual/2026.html">
+<link rel="icon" href="https://victory6558.github.io/github-cn-finder/icon.svg" type="image/svg+xml">
+<meta property="og:title" content="2026 年度精选 - 八级甲的GitHub中文站">
+<meta property="og:description" content="20 个今年最值得中文用户知道的开源项目">
+<meta property="og:image" content="https://victory6558.github.io/github-cn-finder/og/annual-2026.png">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--text:#f5f5f7;--text2:#98989d;--border:rgba(255,255,255,.12);--accent:#0a84ff;--star:#ffd60a;--fill:rgba(120,120,128,.28);--hairline:rgba(255,255,255,.09);--nav:rgba(0,0,0,.72)}
+/* 苹果设计层 v2.0：子页没有主题开关，跟随系统偏好 */
+@media (prefers-color-scheme: light){:root{--bg:#f5f5f7;--card:#fff;--card2:#fafafc;--text:#1d1d1f;--text2:#6e6e73;--border:rgba(0,0,0,.10);--accent:#0071e3;--star:#ff9500;--fill:rgba(120,120,128,.14);--hairline:rgba(0,0,0,.07);--nav:rgba(255,255,255,.72)}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;padding:0 0 40px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-head{background:var(--card);border-bottom:1px solid var(--border);padding:12px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:10}
+.site-head .logo{font-weight:700;font-size:15px}
+.site-head .back{margin-left:auto;font-size:13px;color:var(--text2)}
+.container{max-width:760px;margin:0 auto;padding:24px 16px}
+h1{font-size:24px;line-height:1.4;margin-bottom:4px}
+h1 .en{color:var(--text2);font-size:14px;font-weight:400}
+.meta-row{color:var(--text2);font-size:13px;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.meta-row .tag{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:2px 10px}
+.meta-row .star{color:var(--star)}
+.desc{font-size:15px;margin:0 0 18px}
+.detail{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;font-size:13.5px;white-space:pre-wrap;margin-bottom:18px}
+.detail-tip{font-size:12px;color:var(--text2);margin-top:8px;padding-top:6px;border-top:1px dashed var(--border)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;padding:10px 18px;border-radius:10px;font-size:14px}
+.btn.ghost{background:var(--card);color:var(--accent);border:1px solid var(--accent)}
+.foot-note{font-size:12px;color:var(--text2);border-top:1px dashed var(--border);padding-top:12px;margin-top:24px}
+footer{text-align:center;font-size:12px;color:var(--text2);margin-top:32px}
+.list-item{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed var(--border)}
+.list-item .nm{font-weight:600;font-size:14.5px}
+.list-item .ds{color:var(--text2);font-size:13px;flex:1}
+.list-item .st{color:var(--star);font-size:12px;white-space:nowrap}
+.related{margin:22px 0 4px;border-top:1px dashed var(--border);padding-top:16px}
+.related h2{font-size:16px;margin-bottom:8px}
+.related .list-item{padding:7px 0}
+.related-more{display:inline-block;margin-top:8px;font-size:13px}
+/* v1.33.3：搜索落地页的回站入口——从搜索引擎进来的人只看一页就走 */
+/* v1.38.3：项目数据块（服务端渲染，爬虫也能看到真实数字） */
+.stats{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:0 0 18px}
+.stats h2{font-size:15px;margin:0 0 12px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 8px}
+.stat-grid>div{text-align:center}
+.stat-grid b{display:block;font-size:16px;color:var(--text);font-weight:700}
+.stat-grid span{font-size:11.5px;color:var(--text2)}
+.stats .note{font-size:11.5px;color:var(--text2);margin:12px 0 0;line-height:1.6}
+.site-promo{margin:22px 0 6px;padding:14px 16px;background:var(--card);border:1px solid var(--border);
+  border-left:3px solid var(--accent);border-radius:10px}
+.site-promo .sp-title{font-size:14.5px;font-weight:700;margin-bottom:6px}
+.site-promo .sp-desc{font-size:13px;color:var(--text2);line-height:1.7;margin-bottom:10px}
+.site-promo .sp-links{display:flex;flex-wrap:wrap;gap:8px}
+.site-promo .sp-btn{font-size:13px;padding:7px 12px;border-radius:999px;text-decoration:none;
+  background:var(--accent);color:#fff;white-space:nowrap}
+.site-promo .sp-btn.ghost{background:#21262d;color:var(--text);border:1px solid var(--border)}
+.docs{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin:18px 0}
+.docs h2{font-size:16px;margin-bottom:10px}
+.docs .blk{margin-bottom:12px}
+.docs .blk:last-of-type{margin-bottom:0}
+.docs .lbl{font-size:12px;color:var(--text2);font-weight:600;margin-bottom:4px}
+.docs p{font-size:13.5px}
+.docs ul,.docs ol{padding-left:20px;font-size:13.5px}
+.docs li{margin:3px 0}
+.docs code{background:#1f2630;border:1px solid var(--border);border-radius:5px;padding:1px 6px;font-family:Consolas,Monaco,monospace;font-size:12.5px;color:#7ee787}
+.docs .foot{font-size:12px;color:var(--text2);border-top:1px dashed var(--border);padding-top:8px;margin-top:8px}
+/* ---------- 苹果设计层 v2.0（覆盖上面所有组件，不动类名） ---------- */
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;letter-spacing:-.011em;line-height:1.65;padding:0 0 48px;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Segoe UI Variable Text","Segoe UI","Microsoft YaHei",sans-serif}
+.site-head{background:var(--nav);border-bottom:.5px solid var(--hairline);
+  -webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);padding:12px 20px}
+.site-head .logo{font-weight:600;font-size:15px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.site-head .logo-img{width:24px;height:24px;object-fit:contain;display:block;flex:0 0 auto}
+.site-head .back{font-size:13px;color:var(--accent)}
+.container{max-width:720px;padding:28px 20px}
+h1{font-size:27px;line-height:1.25;font-weight:700;letter-spacing:-.032em;margin-bottom:6px}
+h1 .en{font-size:13.5px;font-weight:400;color:var(--text2);letter-spacing:0}
+.meta-row{font-size:12.5px;gap:8px;margin:10px 0 20px}
+.meta-row .tag{background:var(--fill);border:none;border-radius:999px;padding:4px 11px;font-weight:500}
+.desc{font-size:15.5px;line-height:1.7;margin:0 0 22px;letter-spacing:-.005em}
+.detail{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:18px 20px;font-size:14px;line-height:1.75}
+.detail-tip{border-top:.5px solid var(--hairline);padding-top:10px;margin-top:12px;font-size:12px}
+.btn{background:var(--accent);color:#fff;border-radius:14px;padding:11px 20px;font-size:14px;font-weight:600;letter-spacing:-.01em}
+.btn.ghost{background:var(--fill);color:var(--text);border:none}
+.btn:active{opacity:.75}
+.foot-note{border-top:.5px solid var(--hairline);padding-top:14px;margin-top:28px;font-size:12px}
+.list-item{border-bottom:.5px solid var(--hairline);padding:12px 0;gap:12px}
+.list-item .nm{font-size:14.5px;font-weight:600;letter-spacing:-.015em}
+.list-item .ds{font-size:13px;line-height:1.55}
+.list-item .st{font-size:12px;font-weight:500}
+.related{border-top:.5px solid var(--hairline);padding-top:18px;margin:26px 0 4px}
+.related h2{font-size:16px;font-weight:600;letter-spacing:-.02em}
+.stats{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:16px 18px;margin:0 0 20px}
+.stats h2{font-size:14px;font-weight:600;letter-spacing:-.01em;margin-bottom:14px}
+.stat-grid b{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.stat-grid span{font-size:11.5px}
+.site-promo{background:var(--card);border:.5px solid var(--hairline);border-left-width:.5px;border-radius:18px;padding:16px 18px;margin:24px 0 6px}
+.site-promo .sp-title{font-size:14.5px;font-weight:600;letter-spacing:-.015em}
+.site-promo .sp-btn{background:var(--accent);border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:500}
+.site-promo .sp-btn.ghost{background:var(--fill);color:var(--text);border:none}
+.docs{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:18px 20px}
+.docs h2{font-size:15.5px;font-weight:600;letter-spacing:-.02em}
+.docs code{background:var(--fill);border:none;border-radius:7px;color:var(--text);font-size:12.5px;padding:2px 7px}
+.foot-note,.detail-tip,.related,.docs .foot{border-style:solid;border-width:.5px 0 0 0}
+footer{font-size:12px;color:var(--text2);margin-top:36px}
+
+.ann-hero{background:linear-gradient(135deg,rgba(88,166,255,.18),rgba(163,113,247,.14));
+  border:1px solid var(--border);border-radius:14px;padding:18px 20px;margin:14px 0 22px}
+.ann-hero h1{font-size:26px;margin:0 0 6px}
+.ann-hero .sub{color:var(--text2);font-size:13.5px;line-height:1.7}
+.ann-hero .meta{margin-top:10px;font-size:12px;color:var(--text2)}
+.ann-group{margin:26px 0 0}
+.ann-group h2{font-size:18px;margin:0 0 4px}
+.ann-group .gdesc{font-size:13px;color:var(--text2);margin-bottom:12px;line-height:1.7}
+.ann-item{display:flex;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:12px 14px;margin-bottom:10px;text-decoration:none;color:var(--text)}
+.ann-item:hover{border-color:var(--accent)}
+.ann-no{flex:0 0 28px;height:28px;border-radius:8px;background:var(--card2);color:var(--text2);
+  font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.ann-main{flex:1;min-width:0}
+.ann-name{font-size:15px;font-weight:600;color:var(--text)}
+.ann-repo{font-size:11.5px;color:var(--text2);margin-left:8px}
+.ann-why{font-size:13px;color:#c9d1d9;line-height:1.7;margin-top:4px}
+.ann-meta{font-size:11.5px;color:var(--star);margin-top:5px}
+.ann-foot{margin-top:26px;font-size:12.5px;color:var(--text2);line-height:1.8}
+
+</style>
+</head>
+<body>
+<header class="site-head"><span class="logo"><img class="logo-img" src="../logo-mark.png" alt="">八级甲的GitHub中文站</span><a class="back" href="../index.html">← 返回首页</a></header>
+<main class="container">
+<div class="ann-hero">
+<h1>2026 年度精选</h1>
+<div class="sub">20 个今年最值得中文用户知道的开源项目</div>
+<div class="sub" style="margin-top:8px">从 162 个收录项目里挑出来的 20 个：装电脑先用、AI 这一年真正好用的、程序员天天开的、做内容离不开的、还有纯粹值得玩的。每组 4 个，按「先能用起来」排序。</div>
+<div class="meta">共 20 个项目 · 由人工挑选 · 更新于 2026-11-11</div>
+</div>
+<div class="ann-group"><h2>装机必装</h2><div class="gdesc">换电脑、重装系统，先装这四个，日常舒服度立刻不一样。</div>
+<a class="ann-item" href="../p/microsoft-PowerToys.html"><span class="ann-no">1</span><span class="ann-main"><span class="ann-name">PowerToys 效率工具</span><span class="ann-repo">microsoft/PowerToys</span><div class="ann-why">微软自己出的系统增强包：窗口分屏、批量重命名、取色、快捷启动，装完就回不去。</div><div class="ann-meta">⭐ 140,019 · 文件与系统</div></span></a>
+<a class="ann-item" href="../p/localsend-localsend.html"><span class="ann-no">2</span><span class="ann-main"><span class="ann-name">LocalSend 局域网传文件</span><span class="ann-repo">localsend/localsend</span><div class="ann-why">手机和电脑在同一个 Wi-Fi 下互传文件，不用数据线、不用微信传自己，苹果安卓都能通。</div><div class="ann-meta">⭐ 95,952 · 网络与下载</div></span></a>
+<a class="ann-item" href="../p/gorhill-uBlock.html"><span class="ann-no">3</span><span class="ann-main"><span class="ann-name">uBlock 广告拦截</span><span class="ann-repo">gorhill/uBlock</span><div class="ann-why">浏览器广告拦截的事实标准，装完网页干净一半，还省流量。</div><div class="ann-meta">⭐ 68,863 · 安全与隐私</div></span></a>
+<a class="ann-item" href="../p/Stirling-Tools-Stirling-PDF.html"><span class="ann-no">4</span><span class="ann-main"><span class="ann-name">Stirling-PDF 工具箱</span><span class="ann-repo">Stirling-Tools/Stirling-PDF</span><div class="ann-why">把 PDF 合并、拆分、转 Word、加水印做成网页工具，敏感文件不用上传到别人的服务器。</div><div class="ann-meta">⭐ 95,122 · 办公与效率</div></span></a>
+</div>
+<div class="ann-group"><h2>AI 这一年</h2><div class="gdesc">不看参数看能不能用：这四个是从「能跑」到「好用」的分水岭。</div>
+<a class="ann-item" href="../p/ollama-ollama.html"><span class="ann-no">5</span><span class="ann-main"><span class="ann-name">Ollama 本地大模型</span><span class="ann-repo">ollama/ollama</span><div class="ann-why">一条命令在自己电脑上跑大模型，是今年大多数人接触本地 AI 的第一步。</div><div class="ann-meta">⭐ 184,935 · AI 对话与写作</div></span></a>
+<a class="ann-item" href="../p/open-webui-open-webui.html"><span class="ann-no">6</span><span class="ann-main"><span class="ann-name">Open WebUI 聊天界面</span><span class="ann-repo">open-webui/open-webui</span><div class="ann-why">给本地模型配一个 ChatGPT 那样的界面，装完就是自己的私人 AI 助手。</div><div class="ann-meta">⭐ 156,881 · AI 对话与写作</div></span></a>
+<a class="ann-item" href="../p/deepseek-ai-DeepSeek-V3.html"><span class="ann-no">7</span><span class="ann-main"><span class="ann-name">DeepSeek 大模型</span><span class="ann-repo">deepseek-ai/DeepSeek-V3</span><div class="ann-why">国产开源大模型里中文能力最稳的一档，写材料、读长文都够用。</div><div class="ann-meta">⭐ 104,627 · AI 对话与写作</div></span></a>
+<a class="ann-item" href="../p/Comfy-Org-ComfyUI.html"><span class="ann-no">8</span><span class="ann-main"><span class="ann-name">ComfyUI 绘画工作流</span><span class="ann-repo">Comfy-Org/ComfyUI</span><div class="ann-why">AI 绘画的「工作流」玩法，节点连线听起来吓人，学会之后出图可控性完全是另一个层次。</div><div class="ann-meta">⭐ 143,369 · AI 生成与图像</div></span></a>
+</div>
+<div class="ann-group"><h2>程序员利器</h2><div class="gdesc">每天要开的那几个：编辑器、终端里的 AI、以及让命令行不再难记的工具。</div>
+<a class="ann-item" href="../p/microsoft-vscode.html"><span class="ann-no">9</span><span class="ann-main"><span class="ann-name">VS Code 编辑器</span><span class="ann-repo">microsoft/vscode</span><div class="ann-why">全球最多人用的代码编辑器，插件生态无敌，中文资料也最多。</div><div class="ann-meta">⭐ 194,362 · 开发者工具</div></span></a>
+<a class="ann-item" href="../p/anomalyco-opencode.html"><span class="ann-no">10</span><span class="ann-main"><span class="ann-name">OpenCode 终端编程 Agent</span><span class="ann-repo">anomalyco/opencode</span><div class="ann-why">直接在终端里让 AI 读代码、改 bug、跑测试，不绑定某一家 IDE。</div><div class="ann-meta">⭐ 225,155 · 开发者工具</div></span></a>
+<a class="ann-item" href="../p/obra-superpowers.html"><span class="ann-no">11</span><span class="ann-main"><span class="ann-name">Superpowers 开发方法论</span><span class="ann-repo">obra/superpowers</span><div class="ann-why">教 AI 编程助手「先想清楚需求再动手」，能明显减少它瞎改代码。</div><div class="ann-meta">⭐ 313,830 · 开发者工具</div></span></a>
+<a class="ann-item" href="../p/jesseduffield-lazygit.html"><span class="ann-no">12</span><span class="ann-main"><span class="ann-name">Lazygit 可视化 Git</span><span class="ann-repo">jesseduffield/lazygit</span><div class="ann-why">终端里的 Git 可视化，提交、切分支、解冲突点几下就行，不用背命令。</div><div class="ann-meta">⭐ 83,435 · 开发者工具</div></span></a>
+</div>
+<div class="ann-group"><h2>创作者工具</h2><div class="gdesc">拍、剪、录、转、修——一个人做内容，这套开源工具够用。</div>
+<a class="ann-item" href="../p/obsproject-obs-studio.html"><span class="ann-no">13</span><span class="ann-main"><span class="ann-name">OBS 录屏直播</span><span class="ann-repo">obsproject/obs-studio</span><div class="ann-why">录屏直播的标准答案，主播和网课老师几乎人手一个。</div><div class="ann-meta">⭐ 78,309 · 影音与直播</div></span></a>
+<a class="ann-item" href="../p/KDE-kdenlive.html"><span class="ann-no">14</span><span class="ann-main"><span class="ann-name">Kdenlive 免费剪辑</span><span class="ann-repo">KDE/kdenlive</span><div class="ann-why">免费的视频剪辑软件，多轨时间线、字幕、转场都有，不用买订阅。</div><div class="ann-meta">⭐ 5,940 · 影音与直播</div></span></a>
+<a class="ann-item" href="../p/yt-dlp-yt-dlp.html"><span class="ann-no">15</span><span class="ann-main"><span class="ann-name">yt-dlp 视频下载</span><span class="ann-repo">yt-dlp/yt-dlp</span><div class="ann-why">上千个网站的视频都能下，做素材收集绕不开它。</div><div class="ann-meta">⭐ 202,716 · 影音与直播</div></span></a>
+<a class="ann-item" href="../p/GNOME-gimp.html"><span class="ann-no">16</span><span class="ann-main"><span class="ann-name">GIMP 免费修图</span><span class="ann-repo">GNOME/gimp</span><div class="ann-why">开源的修图软件，PhotoShop 的平民替代，日常抠图改图足够。</div><div class="ann-meta">⭐ 6,547 · AI 生成与图像</div></span></a>
+</div>
+<div class="ann-group"><h2>学与玩</h2><div class="gdesc">不为了工作，为了好奇：两个学编程的、两个能玩很久的。</div>
+<a class="ann-item" href="../p/codecrafters-io-build-your-own-x.html"><span class="ann-no">17</span><span class="ann-main"><span class="ann-name">手把手造轮子</span><span class="ann-repo">codecrafters-io/build-your-own-x</span><div class="ann-why">亲手从零造数据库、操作系统、浏览器——看完你会真的理解它们怎么工作。</div><div class="ann-meta">⭐ 556,507 · 学编程</div></span></a>
+<a class="ann-item" href="../p/nilbuild-developer-roadmap.html"><span class="ann-no">18</span><span class="ann-main"><span class="ann-name">程序员路线图</span><span class="ann-repo">nilbuild/developer-roadmap</span><div class="ann-why">程序员成长路线图，纠结「下一步学什么」的时候翻它最有用。</div><div class="ann-meta">⭐ 370,509 · 学编程</div></span></a>
+<a class="ann-item" href="../p/godotengine-godot.html"><span class="ann-no">19</span><span class="ann-main"><span class="ann-name">Godot 游戏引擎</span><span class="ann-repo">godotengine/godot</span><div class="ann-why">免费开源的游戏引擎，2D 3D 都能做，独立开发者的首选。</div><div class="ann-meta">⭐ 119,139 · 游戏娱乐</div></span></a>
+<a class="ann-item" href="../p/immich-app-immich.html"><span class="ann-no">20</span><span class="ann-main"><span class="ann-name">Immich 照片备份</span><span class="ann-repo">immich-app/immich</span><div class="ann-why">把手机照片备份到自己的服务器，像自建版 iCloud 相册。</div><div class="ann-meta">⭐ 117,342 · 手机 App</div></span></a>
+</div>
+<div class="ann-foot">这份榜单是人工挑的，标准是「中文用户用得上」而不是 star 高。没选上的不代表不好——全部 162 个都在 <a href="../list.html">完整清单</a> 里。<br><a href="../index.html">← 回首页</a> · <a href="../c/index.html">📚 专题合辑</a></div>
+</main>
+</body>
+</html>

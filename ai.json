@@ -1,0 +1,4718 @@
+{
+ "updated": "2026-12-07",
+ "plats": [
+  {
+   "id": "cc",
+   "zh": "Claude Code"
+  },
+  {
+   "id": "codex",
+   "zh": "Codex"
+  },
+  {
+   "id": "cursor",
+   "zh": "Cursor"
+  },
+  {
+   "id": "gemini",
+   "zh": "Gemini CLI"
+  },
+  {
+   "id": "dsh",
+   "zh": "DeepSeek Harness"
+  },
+  {
+   "id": "mcp",
+   "zh": "任意 MCP 客户端"
+  },
+  {
+   "id": "any",
+   "zh": "通用"
+  }
+ ],
+ "uses": [
+  {
+   "id": "code",
+   "zh": "写代码"
+  },
+  {
+   "id": "review",
+   "zh": "审查与质量"
+  },
+  {
+   "id": "debug",
+   "zh": "调试与理解代码"
+  },
+  {
+   "id": "design",
+   "zh": "设计与前端"
+  },
+  {
+   "id": "docs",
+   "zh": "写作与文档"
+  },
+  {
+   "id": "research",
+   "zh": "科研与数据"
+  },
+  {
+   "id": "memory",
+   "zh": "记忆与上下文"
+  },
+  {
+   "id": "tool",
+   "zh": "提效工具"
+  },
+  {
+   "id": "list",
+   "zh": "清单资源"
+  }
+ ],
+ "hows": {
+  "cc-plugin": "在 Claude Code 里用 /plugin 搜名字装",
+  "skill-dir": "把 skill 目录放进工作区（Claude Code → .claude/，Codex → .codex/，其余 → .skill/）",
+  "mcp": "在客户端的 MCP 配置里加一条",
+  "tool": "先当普通软件装上，再让代理调用它",
+  "list": "直接看，不用装",
+  "dsh-market": "在 DSH 的插件市场里搜名字装（或解压到工作区 .skill/）"
+ },
+ "items": [
+  {
+   "n": "obra/superpowers",
+   "zh": "超能力",
+   "w": "给编码代理装一整套开发方法论：先想清楚再动手、写测试、拆子任务并行。",
+   "who": "想让 AI 按流程干活，而不是随手糊一段代码",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "装完前几分钟会误以为它变慢了——它在先读方法论、再动手。",
+   "s": 334194,
+   "d": "2026-11-28",
+   "src": "community"
+  },
+  {
+   "n": "affaan-m/ECC",
+   "zh": "代理调优系统",
+   "w": "从技能、直觉、记忆、安全、调研几个角度给代理做性能优化。",
+   "who": "觉得代理「不够聪明」，想系统性调",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "code",
+   "h": "cc-plugin",
+   "x": "概念多，别一次全开，否则不知道是哪一项起了作用。",
+   "s": 317958,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "deepseek-ai/deepseek-harness",
+   "zh": "DSH 本体",
+   "w": "DeepSeek 的代理运行环境，万物皆插件——界面、工具、技能都是插件。",
+   "who": "想把代理能力自己拼装",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "装插件前先看清它要什么权限。",
+   "s": 291794,
+   "d": "2026-12-05",
+   "src": "official"
+  },
+  {
+   "n": "anthropics/skills",
+   "zh": "官方技能库",
+   "w": "Anthropic 官方维护的 Agent Skills 仓库，是「技能长什么样」的参考标准。",
+   "who": "想自己写 skill、或想看清规范的人",
+   "p": [
+    "cc",
+    "any"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "这是样板间不是套装，多数人装两三个就够，别整个搬。",
+   "s": 205340,
+   "d": "2026-12-04",
+   "src": "official"
+  },
+  {
+   "n": "microsoft/markitdown",
+   "zh": "转 Markdown",
+   "w": "微软官方：把 PDF、Word、Excel、PPT、图片转成 Markdown 喂给模型。",
+   "who": "手上全是文档，想让 AI 读",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "tool",
+   "x": "扫描版 PDF 转出来是空的，它不做 OCR。",
+   "s": 200190,
+   "d": "2026-12-03",
+   "src": "bigco"
+  },
+  {
+   "n": "farion1231/cc-switch",
+   "zh": "多引擎切换",
+   "w": "桌面小工具，一键在 Claude Code、Codex、OpenCode、DeepSeek Harness 之间切账号。",
+   "who": "同时用好几家模型 / 好几个号",
+   "p": [
+    "cc",
+    "codex",
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "它管的是配置文件的读写，切换前确认没在跑长任务。",
+   "s": 159643,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "zh": "界面设计智能",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "s": 160165,
+   "d": "2026-12-07",
+   "src": "community",
+   "w": "给 AI 补一套界面设计判断：配色、间距、层级、组件该长什么样，做出来的页面不像模板。",
+   "who": "让 AI 写前端，出来总是那副灰蓝卡片样",
+   "x": "它管的是「好看」，不管「能不能用」；交互逻辑还得自己过一遍。"
+  },
+  {
+   "n": "Graphify-Labs/graphify",
+   "zh": "代码图谱",
+   "w": "把代码库连同文档、SQL、配置、PDF 变成可查询的知识图谱。",
+   "who": "接手一个完全陌生的仓库",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "debug",
+   "h": "skill-dir",
+   "x": "图谱质量取决于仓库结构，乱的仓库出来也乱。",
+   "s": 158000,
+   "d": "2026-12-06",
+   "src": "community"
+  },
+  {
+   "n": "garrytan/gstack",
+   "zh": "可信交付",
+   "w": "围绕「代理写的代码能不能信」：审查、QA、危险命令拦截、自带证据的 PR。",
+   "who": "让 AI 直接改生产代码",
+   "p": [
+    "cc",
+    "codex",
+    "any"
+   ],
+   "u": "review",
+   "h": "skill-dir",
+   "x": "拦截规则要按自己项目调，默认规则会误伤一些正常命令。",
+   "s": 142774,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "Leonxlnx/taste-skill",
+   "zh": "审美技能",
+   "w": "给代理补上「审美」：先定艺术方向、找参考图，再用浏览器检查结果。",
+   "who": "AI 做的页面总是一股模板味",
+   "p": [
+    "cc",
+    "codex",
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "它会先跟你确认风格，别嫌啰嗦，跳过这步就白装了。",
+   "s": 126599,
+   "d": "2026-12-04",
+   "src": "community"
+  },
+  {
+   "n": "addyosmani/agent-skills",
+   "zh": "工程流程技能",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "s": 123185,
+   "d": "2026-12-03",
+   "src": "bigco",
+   "w": "把资深工程师那一套流程（先写规格、再动手、过测试、再看一遍）做成技能，逼 AI 按顺序走。",
+   "who": "AI 一上来就写代码、回头发现方向错了",
+   "x": "流程重的项目才划算，改一行文案这种别用，光走流程就比干活久。"
+  },
+  {
+   "n": "pbakaus/impeccable",
+   "zh": "设计词汇",
+   "w": "一套能指挥代理的设计语言：polish（打磨）、bolder（更大胆）、critique（挑刺）、audit（审查）。",
+   "who": "说不清「哪里不好看」，只会说「再改改」",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "要先有东西可改，空页面用它没意义。",
+   "s": 123264,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "thedotmack/claude-mem",
+   "zh": "跨会话记忆",
+   "w": "把代理一次会话里干的事记下来，下次接着用。",
+   "who": "每次开新会话都要重新解释一遍项目",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "memory",
+   "h": "cc-plugin",
+   "x": "记忆会越攒越多，定期清理，不然反而拖慢。",
+   "s": 122088,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "punkpeye/awesome-mcp-servers",
+   "zh": "MCP 服务器清单",
+   "w": "最全的 MCP 服务器合集。",
+   "who": "找某个服务的 MCP",
+   "p": [
+    "mcp"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "收录门槛低，里面有大量半成品。",
+   "s": 98900,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "Ebony-Vinyl/dsh-our-free-model",
+   "zh": "免费模型渠道",
+   "w": "装完不用登录、不用填 key，直接用 DeepSeek V4.1 Flash、Kimi K3 这类模型。",
+   "who": "想先试试不同模型的手感，又不想充钱",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "s": 95520,
+   "d": "2026-12-07",
+   "mine": true,
+   "src": "community",
+   "x": "免费渠道是别人的池子，空闲时很快，排队时别指望它。"
+  },
+  {
+   "n": "modelcontextprotocol/servers",
+   "zh": "官方 MCP 服务器集",
+   "p": [
+    "mcp",
+    "any"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "s": 92614,
+   "d": "2026-12-05",
+   "src": "official",
+   "w": "MCP 官方维护的参考服务器合集：文件系统、Git、抓网页、SQLite 这些基础能力都在里面。",
+   "who": "想接工具但不知道从哪个开始",
+   "x": "这是一堆独立服务器，不是装一个就全有；按需要挑，每个都要单独配命令和权限。"
+  },
+  {
+   "n": "ComposioHQ/awesome-claude-skills",
+   "zh": "技能清单",
+   "w": "Claude Skills 的精选清单。",
+   "who": "想找现成技能",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "同上，自己再筛一遍。",
+   "s": 81167,
+   "d": "2026-09-18",
+   "src": "bigco"
+  },
+  {
+   "n": "mvanhorn/last30days-skill",
+   "zh": "最近 30 天",
+   "w": "跨 Reddit、X、YouTube、HN、Polymarket 抓一个话题最近的声音。",
+   "who": "要调研「大家最近在聊什么」",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "依赖外部接口，抓不到时会静默少几条。",
+   "s": 81681,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "cathrynlavery/diagram-design",
+   "zh": "图表设计",
+   "w": "54 种图表的设计规范，让代理画出来的图不再是默认样式。",
+   "who": "要出架构图、流程图、说明图",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "它管的是设计不是数据，数据错了照样错。",
+   "s": 80138,
+   "d": "2026-12-06",
+   "src": "community"
+  },
+  {
+   "n": "blader/humanizer",
+   "zh": "去 AI 味",
+   "w": "把文本里那股「AI 写的」痕迹改掉。",
+   "who": "发出去的东西被说像 AI 写的",
+   "p": [
+    "cc",
+    "codex",
+    "any"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "它改语气不改事实，事实错了照样错。",
+   "s": 77873,
+   "d": "2026-11-19",
+   "src": "community"
+  },
+  {
+   "n": "Nutlope/hallmark",
+   "zh": "去模板味",
+   "w": "专门针对「一眼 AI 做」的设计，把那些烂大街的排版换掉。",
+   "who": "落地页、个人站做得像模板",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "风格偏克制，做花哨页面要另找。",
+   "s": 68047,
+   "d": "2026-11-11",
+   "src": "community"
+  },
+  {
+   "n": "upstash/context7",
+   "zh": "实时文档",
+   "w": "给代理喂对应版本的官方文档，减少「凭记忆写 API」。",
+   "who": "用的库版本新、API 老变",
+   "p": [
+    "cc",
+    "cursor",
+    "any"
+   ],
+   "u": "memory",
+   "h": "mcp",
+   "x": "文档覆盖有盲区，冷门库查不到。",
+   "s": 66017,
+   "d": "2026-12-07",
+   "src": "bigco"
+  },
+  {
+   "n": "ayghri/i-have-adhd",
+   "zh": "直给结论",
+   "w": "让代理别再铺垫，先给答案再给理由。",
+   "who": "受不了「总的来说…首先…其次…」",
+   "p": [
+    "cc",
+    "codex",
+    "any"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "适合读，不适合当正式文档模板。",
+   "s": 65107,
+   "d": "2026-12-06",
+   "src": "community"
+  },
+  {
+   "n": "emilkowalski/skills",
+   "zh": "动效与交互",
+   "w": "设计师 / 工程师写的界面技能，重点是动效和交互手感。",
+   "who": "页面能看但「不跟手」",
+   "p": [
+    "cc",
+    "codex",
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "偏 Web 前端，原生 App 用不上。",
+   "s": 63407,
+   "d": "2026-12-02",
+   "src": "community"
+  },
+  {
+   "n": "ChromeDevTools/chrome-devtools-mcp",
+   "zh": "浏览器调试",
+   "w": "让代理直接开 Chrome，看网络请求、控制台报错、DOM。",
+   "who": "调前端 bug，尤其是样式和请求",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "它开的是你自己的浏览器，登录态在，小心它乱点。",
+   "s": 61588,
+   "d": "2026-12-03",
+   "src": "official"
+  },
+  {
+   "n": "Imbad0202/academic-research-skills",
+   "zh": "学术研究",
+   "w": "从选题调研到写作、审稿、返修的整套学术流程技能。",
+   "who": "写论文、做文献综述",
+   "p": [
+    "cc",
+    "codex",
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "它给流程不给你数据，实验还得自己做。",
+   "s": 59924,
+   "d": "2026-12-06",
+   "src": "community"
+  },
+  {
+   "n": "K-Dense-AI/scientific-agent-skills",
+   "zh": "科研技能库",
+   "w": "面向科研的技能集合，把通用代理变成能干实验活的助手。",
+   "who": "做数据分析、跑计算",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "装之前先确认它调的工具你都装了。",
+   "s": 59813,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "hesreallyhim/awesome-claude-code",
+   "zh": "Claude Code 资源清单",
+   "w": "社区手工挑的 Claude Code 资源，更新勤。",
+   "who": "想系统了解这个生态",
+   "p": [
+    "cc"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "清单类只能当索引，别指望它帮你判断好坏。",
+   "s": 59548,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "alibaba/open-code-review",
+   "zh": "阿里代码审查",
+   "w": "阿里开源的代码审查工具，规则确定性与模型判断混合。",
+   "who": "团队要做统一审查、或想给自己加一道关",
+   "p": [
+    "cc",
+    "any"
+   ],
+   "u": "review",
+   "h": "tool",
+   "x": "它是独立工具，属于「给项目装」而不是「给 AI 装」。",
+   "s": 58563,
+   "d": "2026-12-04",
+   "src": "bigco"
+  },
+  {
+   "n": "obsidianmd/obsidian-skills",
+   "zh": "笔记库连接",
+   "w": "让代理读写 Obsidian，以及 Markdown、Bases、JSON Canvas 这些开放格式。",
+   "who": "知识都在 Obsidian 里",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "先备份库，代理误删不好恢复。",
+   "s": 56967,
+   "d": "2026-11-26",
+   "src": "official"
+  },
+  {
+   "n": "DeusData/codebase-memory-mcp",
+   "zh": "代码记忆",
+   "w": "本地代码知识图谱，连起代码、文档和基础设施。",
+   "who": "老项目、文档散落各处",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "索引是一次性的，代码大改后要重建。",
+   "s": 49732,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "wshobson/agents",
+   "zh": "代理插件合集",
+   "w": "一批现成的 agents / skills / commands，Claude Code、Codex、Cursor 都能用。",
+   "who": "想一次配齐常用角色（架构师、审查员、测试）",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "code",
+   "h": "cc-plugin",
+   "x": "一次装全会往上下文里塞很多描述，先挑三个。",
+   "s": 43312,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "microsoft/playwright-mcp",
+   "zh": "浏览器自动化",
+   "w": "微软官方的 Playwright MCP，跑测试、抓页面、点按钮。",
+   "who": "要代理自己验证「点了到底行不行」",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "跑起来比你手动点慢，适合验证不适合探索。",
+   "s": 40635,
+   "d": "2026-12-01",
+   "src": "bigco"
+  },
+  {
+   "n": "virgiliojr94/book-to-skill",
+   "zh": "书变技能",
+   "w": "把一本技术书的 PDF 拆成能随时查的 skill。",
+   "who": "买了书但从来不复读",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "只对有清晰结构的书有效，散文类的会拆碎。",
+   "s": 39877,
+   "d": "2026-12-06",
+   "src": "community"
+  },
+  {
+   "n": "ccch1mneyyy/dsh-Go",
+   "zh": "口袋 DSH",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "src": "community",
+   "w": "把 DSH 装进手机：手机上本机跑，也能从手机遥控电脑上那个。",
+   "who": "想在地铁上接着用的人",
+   "x": "手机屏幕小，插件面板多半要重新适配；先跑通两三个常用的，再谈全量。",
+   "s": 39932,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "VoltAgent/awesome-agent-skills",
+   "zh": "千技能清单",
+   "w": "从官方团队和社区收的 1000+ 技能。",
+   "who": "要按领域找",
+   "p": [
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "体量大但同质化严重。",
+   "s": 37879,
+   "d": "2026-11-29",
+   "src": "bigco"
+  },
+  {
+   "n": "github/github-mcp-server",
+   "zh": "GitHub 官方 MCP",
+   "p": [
+    "mcp",
+    "cursor",
+    "cc"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "s": 35039,
+   "d": "2026-12-04",
+   "src": "official",
+   "w": "GitHub 自己出的 MCP 服务器：让 AI 直接读仓库、翻 issue、开 PR、搜代码，不用再复制粘贴。",
+   "who": "一天里有一半时间在 GitHub 上翻 issue 和 PR",
+   "x": "权限要单独配，默认别给写权限；它能把 PR 直接提出来，也给错了能提出来。"
+  },
+  {
+   "n": "davila7/claude-code-templates",
+   "zh": "模板库",
+   "w": "Claude Code 的模板 / 组件 / hooks 合集，一条命令装一套。",
+   "who": "刚上手 Claude Code，不知道配什么",
+   "p": [
+    "cc"
+   ],
+   "u": "code",
+   "h": "cc-plugin",
+   "x": "模板体积大，装完先看它往你目录里写了什么。",
+   "s": 34874,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "oraios/serena",
+   "zh": "语义代码检索",
+   "w": "按语义找代码、按符号改代码的 MCP，比全文搜索准。",
+   "who": "项目大到 grep 找不动",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "首次索引要等，大仓库别指望立刻可用。",
+   "s": 32024,
+   "d": "2026-12-04",
+   "src": "community"
+  },
+  {
+   "n": "yamadashy/repomix",
+   "zh": "整仓打包",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "s": 29694,
+   "d": "2026-12-06",
+   "src": "community",
+   "w": "把一个仓库连同目录结构打成一个文件，方便整个丢给模型看，还带 token 数估算。",
+   "who": "要问「这个项目整体怎么设计的」",
+   "x": "仓库大了 token 爆得很快，先看它给的 token 估算再决定丢多少。"
+  },
+  {
+   "n": "NVIDIA/SkillSpector",
+   "zh": "技能安检",
+   "w": "扫一遍你装的技能：有没有藏坏指令、有没有越权访问、供应链是不是可信。",
+   "who": "从社区乱装技能、或在公司电脑上用",
+   "p": [
+    "cc",
+    "codex",
+    "any"
+   ],
+   "u": "review",
+   "h": "tool",
+   "x": "它不是给你写代码的，是给你「装之前先看一眼」的。",
+   "s": 29061,
+   "d": "2026-12-04",
+   "src": "bigco"
+  },
+  {
+   "n": "eyaltoledano/claude-task-master",
+   "zh": "任务大师",
+   "w": "把一句需求拆成任务清单，代理一条条做、一条条勾。",
+   "who": "需求大、怕它做着做着跑偏",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "code",
+   "h": "mcp",
+   "x": "拆出来的任务要人扫一眼，它自己拆也会拆歪。",
+   "s": 28603,
+   "d": "2026-12-02",
+   "src": "community"
+  },
+  {
+   "n": "awesome-dsh-plugin/awesome-dsh-plugin",
+   "zh": "DSH 插件清单",
+   "p": [
+    "dsh"
+   ],
+   "u": "list",
+   "h": "list",
+   "s": 26327,
+   "d": "2026-12-07",
+   "src": "community",
+   "w": "把 DSH 的插件按用途列了一遍，省得自己在插件市场里翻。",
+   "who": "刚装 DSH，不知道该配什么",
+   "x": "清单只给名字和一句话，装之前还是要自己看仓库；收录不等于好用。"
+  },
+  {
+   "n": "agentsmd/agents.md",
+   "zh": "AGENTS.md 规范",
+   "p": [
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "docs",
+   "h": "list",
+   "s": 25893,
+   "d": "2026-09-10",
+   "src": "community",
+   "w": "给 AI 写说明书的开放格式：项目怎么跑、哪些地方别碰，写成一份固定位置的文件，各家代理都认。",
+   "who": "每次开新会话都要重复交代一遍项目背景",
+   "x": "它只是格式和示例，不装任何东西；真正省事的是你愿意花半小时把这份文件写对。"
+  },
+  {
+   "n": "SuperClaude-Org/SuperClaude_Framework",
+   "zh": "超级框架",
+   "w": "给 Claude Code 加专用命令和「认知角色」，把一个通用助手拆成几个专家。",
+   "who": "每天长时间用 Claude Code 干活",
+   "p": [
+    "cc"
+   ],
+   "u": "code",
+   "h": "cc-plugin",
+   "x": "它改的是全局配置，出问题先备份 ~/.claude。",
+   "s": 23984,
+   "d": "2026-12-03",
+   "src": "community"
+  },
+  {
+   "n": "xerj-org/xerj",
+   "zh": "本地检索",
+   "w": "一个 Rust 二进制，把代码和文档建索引，供代理搜索。",
+   "who": "不想依赖云端向量库",
+   "p": [
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "单机工具，团队协作要各自建索引。",
+   "s": 25379,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "czlonkowski/n8n-mcp",
+   "zh": "工作流操作",
+   "w": "让代理直接查、改、调 n8n 的工作流。",
+   "who": "自动化都跑在 n8n 上",
+   "p": [
+    "cc",
+    "cursor",
+    "any"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "改工作流前先导出备份。",
+   "s": 23353,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "liyupi/ai-guide",
+   "zh": "中文 AI 资源大全",
+   "w": "鱼皮整理的 AI 教程与资源，偏入门。",
+   "who": "刚开始接触 AI 工具",
+   "p": [
+    "cursor",
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "偏教程，不是工具索引。",
+   "s": 22711,
+   "d": "2026-11-25",
+   "src": "community"
+  },
+  {
+   "n": "dataelement/dsh-desktop",
+   "zh": "DSH 桌面版",
+   "w": "DSH 的桌面端封装。",
+   "who": "不想开终端",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "第三方封装，大版本升级可能跟不上。",
+   "s": 19475,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "Orchestra-Research/AI-Research-SKILLs",
+   "zh": "AI 研究工程",
+   "w": "做 AI 研究 / 训练 / 评测时用得上的技能合集。",
+   "who": "自己训模型、跑评测",
+   "p": [
+    "cursor",
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "偏研究向，工程团队用不到一半。",
+   "s": 15073,
+   "d": "2026-10-11",
+   "src": "community"
+  },
+  {
+   "n": "dsh-market/dsh-market",
+   "zh": "插件市场",
+   "w": "DSH 里的插件市场，浏览、搜索、一键装。",
+   "who": "刚用 DSH，不知道有什么插件",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "社区插件质量参差，先看更新日期。",
+   "s": 14296,
+   "d": "2026-12-06",
+   "src": "community"
+  },
+  {
+   "n": "kajisho5/ffmpeg-skill",
+   "zh": "视频处理",
+   "w": "41 个 FFmpeg 工具，配一套机器可读的约定，让代理剪视频不出错。",
+   "who": "要批量转码、截取、压缩视频",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "tool",
+   "h": "skill-dir",
+   "x": "本机得先装 ffmpeg。",
+   "s": 14883,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "sirmalloc/ccstatusline",
+   "zh": "状态栏",
+   "w": "把 Claude Code 的状态栏做成能看成本、上下文余量、模型的样式。",
+   "who": "想知道自己一次对话烧了多少钱",
+   "p": [
+    "cc",
+    "cursor"
+   ],
+   "u": "review",
+   "h": "tool",
+   "x": "纯显示，不改行为；装完记得重启终端。",
+   "s": 13748,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "zilliztech/claude-context",
+   "zh": "代码库上下文",
+   "w": "把整个代码库做成可检索的向量上下文，按需喂给代理。",
+   "who": "代理老说「我看不到那个文件」",
+   "p": [
+    "cc",
+    "codex",
+    "cursor",
+    "any"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "要额外跑一个向量库，机器弱的会明显卡。",
+   "s": 12759,
+   "d": "2026-11-24",
+   "src": "bigco"
+  },
+  {
+   "n": "MemTensor/MemOS",
+   "zh": "记忆操作系统",
+   "w": "自进化的记忆层，混合检索、长期保存。",
+   "who": "想让代理真正「记得住」",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "概念重，是平台不是插件，别当小工具装。",
+   "s": 12589,
+   "d": "2026-12-07",
+   "src": "community"
+  },
+  {
+   "n": "zhu1090093659/dsh-web",
+   "zh": "网页生态",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "把 DSH 的网页插件攒成一个生态，通过「创意工坊」分发安装。",
+   "who": "想在浏览器里用 DSH、又不想自己配环境的人",
+   "x": "创意工坊里的插件来源杂，装之前看清作者和更新日期。",
+   "s": 10754,
+   "d": "2026-12-06"
+  },
+  {
+   "n": "Fei-Craft/DS-Bot",
+   "zh": "常驻机器人团队",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "给 DSH 配一组长期在线的机器人：主 bot 之外，bot 之间能互发消息、进群协作。",
+   "who": "想让 AI 一直在线接活的人",
+   "x": "长期在线的 bot 会持续吃 token，先算清一天的开销再挂。",
+   "s": 9976,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "revfactory/harness",
+   "zh": "代理团队设计器",
+   "w": "元技能：按你的领域，设计一组分工明确的代理。",
+   "who": "想让多个代理协作，但不知道怎么分工",
+   "p": [
+    "cc",
+    "any"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "先想清楚任务边界，不然设计出来的团队会互相踩。",
+   "s": 9433,
+   "d": "2026-09-28",
+   "src": "community"
+  },
+  {
+   "n": "ranxianglei/billion-context",
+   "zh": "超长会话",
+   "w": "把上下文压缩到能撑一个月的单会话，官方说法是几十亿 token 级。",
+   "who": "一次会话要聊很久，老是撞上下文上限",
+   "p": [
+    "dsh"
+   ],
+   "u": "memory",
+   "h": "dsh-market",
+   "s": 9146,
+   "d": "2026-12-07",
+   "mine": true,
+   "src": "community",
+   "x": "它会重写历史消息，第一次发现对话变短别慌——那是压缩生效了。"
+  },
+  {
+   "n": "elysia395/dsh-wallpaper-engine",
+   "zh": "壁纸引擎",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面，场景壁纸用内置开源引擎实时渲染。",
+   "who": "对着界面一整天、想让它好看点的人",
+   "x": "实时渲染吃显存，笔记本用电池时建议先关掉。",
+   "s": 9041,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "ccch1mneyyy/dsh-TUI",
+   "zh": "终端界面",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "给 DSH 换一个终端界面：开销小、启动快，官方推荐过的 TUI 方案。",
+   "who": "习惯在终端里连着干几小时的人",
+   "x": "TUI 里没有图形面板，用之前确认你要用的插件都有命令行入口。",
+   "s": 8784,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "firecrawl/firecrawl-mcp-server",
+   "zh": "网页抓取",
+   "w": "Firecrawl 官方 MCP：搜索、抓取、批量爬，转成干净文本。",
+   "who": "要让代理读网页内容",
+   "p": [
+    "cc",
+    "cursor",
+    "any"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "要 API key，免费额度有限。",
+   "s": 8011,
+   "d": "2026-12-07",
+   "src": "bigco"
+  },
+  {
+   "n": "yzfly/Awesome-MCP-ZH",
+   "zh": "中文 MCP 指南",
+   "w": "中文的 MCP 精选与入门指南。",
+   "who": "英文看着费劲",
+   "p": [
+    "mcp"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "更新比英文清单慢。",
+   "s": 7898,
+   "d": "2026-11-14",
+   "src": "community"
+  },
+  {
+   "n": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
+   "zh": "余额小鲸鱼",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "挂在界面右下角的小鲸鱼，实时显示 DeepSeek 账户余额，能拖拽吸附。",
+   "who": "怕跑着跑着余额见底的人",
+   "x": "要读你的账户信息，装之前确认它把数据发到哪。",
+   "s": 7567,
+   "d": "2026-10-11"
+  },
+  {
+   "n": "PC2005-cloud/dsh-pet",
+   "zh": "桌面宠物",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "一行命令装好的透明小桌宠，能多开、能改大小位置，还能用 AI 视频自造素材。",
+   "who": "喜欢桌面有点活物的人",
+   "x": "纯装饰，不提升任何能力；开多了会挡住界面。",
+   "s": 7084,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "vinvcn/mattpocock-skills-zh-CN",
+   "zh": "Matt Pocock 技能中文版",
+   "p": [
+    "cc",
+    "codex",
+    "dsh"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "src": "community",
+   "w": "把 Matt Pocock 那套工程技能翻成中文，人工审过每次更新，Claude Code、Codex、DSH 都能装。",
+   "who": "想要成熟方法论、但英文读着累的人",
+   "x": "翻译会滞后上游几天，追新版本还是看原仓库。",
+   "s": 6376,
+   "d": "2026-12-02"
+  },
+  {
+   "n": "netease-youdao/LobsterAI",
+   "zh": "有道本地助手",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "src": "bigco",
+   "w": "网易有道做的本地桌面 agent，底层就是 DSH，带 Office 文档的原生编辑。",
+   "who": "要在本地处理 Word/Excel、又不想数据出机器的人",
+   "x": "它自带一套 DSH 配置，和你原来的可能打架，装之前先备份。",
+   "s": 6253,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "sooperset/mcp-atlassian",
+   "zh": "Jira 与 Confluence",
+   "w": "连 Jira / Confluence，读写工单和文档。",
+   "who": "需求都在 Jira 里",
+   "p": [
+    "cc",
+    "any"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "权限跟着账号走，别拿生产环境的 token 试。",
+   "s": 6192,
+   "d": "2026-11-23",
+   "src": "community"
+  },
+  {
+   "n": "T-Auto/dsh-ops",
+   "zh": "底层运维包",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "一套底层操作工具，目标是少花 token、少绕弯路地把活干完。",
+   "who": "嫌 DSH 干活啰嗦、token 烧得快的人",
+   "x": "动的是底层行为，装完先拿不重要的任务试一轮。",
+   "s": 6157,
+   "d": "2026-12-05"
+  },
+  {
+   "n": "bowenliang123/dsh-context",
+   "zh": "上下文洞察",
+   "w": "看上下文是怎么被吃掉的、哪些能压。",
+   "who": "经常聊到一半被截断",
+   "p": [
+    "dsh"
+   ],
+   "u": "memory",
+   "h": "dsh-market",
+   "x": "官方推荐插件，纯诊断不改行为。",
+   "s": 5691,
+   "d": "2026-12-07",
+   "mine": true,
+   "src": "community"
+  },
+  {
+   "n": "omdsh-dev/DSH-better-sidebar",
+   "zh": "侧边栏底座",
+   "w": "一个开放的侧边栏：文件编辑、终端、侧边对话、Git、子代理，都能挂成 Tab。",
+   "who": "嫌来回切窗口麻烦",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "s": 5446,
+   "d": "2026-12-07",
+   "mine": true,
+   "src": "community",
+   "x": "改了默认布局，不习惯记得留意怎么调回去。"
+  },
+  {
+   "n": "exa-labs/exa-mcp-server",
+   "zh": "语义搜索",
+   "w": "Exa 官方 MCP，按意思搜网页而不是按关键词。",
+   "who": "想找「类似这个」的资料",
+   "p": [
+    "cc",
+    "cursor",
+    "any"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "同样要 key，中文内容覆盖一般。",
+   "s": 5307,
+   "d": "2026-12-02",
+   "src": "bigco"
+  },
+  {
+   "n": "Manavarya09/design-extract",
+   "zh": "设计提取",
+   "w": "一条命令扒下任意网站的设计系统：色板、字阶、间距、组件。",
+   "who": "想抄一个网站的视觉，又不想手工量",
+   "p": [
+    "cc",
+    "cursor",
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "只提取样式不提取版权，别整站照搬。",
+   "s": 5282,
+   "d": "2026-12-02",
+   "src": "community"
+  },
+  {
+   "n": "liustack/modlens",
+   "zh": "视觉插件",
+   "w": "给纯文本模型补上「看图」能力。",
+   "who": "用的模型不支持图片",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "识图效果取决于接的后端模型。",
+   "s": 5157,
+   "d": "2026-11-25",
+   "src": "community"
+  },
+  {
+   "n": "liguobao/ds-harness-remote",
+   "zh": "远程访问",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "用 DSH 插件机制做的远程方案：P2P、端到端加密，电脑、手机、网页都能连回本机。",
+   "who": "在公司和家里两台机器之间来回切的人",
+   "x": "本质是把本机暴露到公网，先确认加密和鉴权都开着。",
+   "s": 4299,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "xmanrui/dsh-im",
+   "zh": "IM 接入",
+   "w": "把飞书、微信、钉钉、QQ、Slack、Telegram 接进 DSH。",
+   "who": "想在外面用手机指挥家里的电脑",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "等于把电脑暴露给聊天软件，权限要收紧。",
+   "s": 4013,
+   "d": "2026-12-06",
+   "src": "community"
+  },
+  {
+   "n": "DSH-APP/DSHA",
+   "zh": "安卓直装版",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "src": "community",
+   "w": "免 ROOT、免 Termux，在安卓手机上直接跑 DSH，带完整 Ubuntu 环境。",
+   "who": "只有手机、没有电脑可折腾的人",
+   "x": "手机上跑完整环境吃内存和电，运存小的机器会卡。",
+   "s": 3891,
+   "d": "2026-11-27"
+  },
+  {
+   "n": "sanjeed5/awesome-cursor-rules-mdc",
+   "zh": "Cursor 规则生成",
+   "p": [
+    "cursor"
+   ],
+   "u": "code",
+   "h": "tool",
+   "s": 3589,
+   "d": "2026-11-23",
+   "src": "community",
+   "w": "按库生成 Cursor 的 .mdc 规则文件，省得自己一条条写「这个框架该怎么用」。",
+   "who": "用 Cursor 但项目规则一直是空的",
+   "x": "生成的是通用最佳实践，不是你这个项目的约定；直接套会和现有代码风格打架。"
+  },
+  {
+   "n": "chuspeeism/dashi-taskboard",
+   "zh": "任务面板",
+   "p": [
+    "dsh",
+    "codex"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "能嵌进界面的任务面板，把长任务拆成看得见的卡片，DSH 和 Codex 都能用。",
+   "who": "一次要跑好几件事的人",
+   "x": "任务多了面板本身也会乱，先定一套自己的命名。",
+   "s": 3587,
+   "d": "2026-12-03"
+  },
+  {
+   "n": "helloHub1212/dsh-windows-mcp",
+   "zh": "Windows 桌面自动化",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "让 DSH 通过 MCP 直接操作 Windows 桌面：开程序、点按钮、读窗口。",
+   "who": "想让 AI 替自己点鼠标的人",
+   "x": "等于把整台电脑交给它，先在小号环境或虚拟机里试。",
+   "s": 3450,
+   "d": "2026-12-05"
+  },
+  {
+   "n": "shaobeichen/dsh-pocket",
+   "zh": "口袋访问",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "电脑上跑 dsh web，手机扫码就能同步看，局域网和公网都行。",
+   "who": "想躺床上看它干活的人",
+   "x": "公网模式要自己解决鉴权，别直接把端口暴露出去。",
+   "s": 3268,
+   "d": "2026-12-06"
+  },
+  {
+   "n": "NanmiCoder/dsh-agent-teams",
+   "zh": "多智能体团队",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "让多个 agent 组队：分工、并行、互相通信，一起啃复杂任务。",
+   "who": "任务大到单个 agent 会跑偏的人",
+   "x": "几个 agent 同时跑就是几份 token，先拿小任务试水。",
+   "s": 3240,
+   "d": "2026-12-01"
+  },
+  {
+   "n": "zilliztech/memsearch",
+   "zh": "统一记忆层",
+   "w": "一套记忆，Claude Code、Codex、DeepSeek Harness 共用。",
+   "who": "在好几个工具之间来回切",
+   "p": [
+    "cc",
+    "codex",
+    "dsh"
+   ],
+   "u": "memory",
+   "h": "dsh-market",
+   "x": "要先起一个本地服务，纯网页用户用不上。",
+   "s": 3012,
+   "d": "2026-12-07",
+   "mine": true,
+   "src": "bigco"
+  },
+  {
+   "n": "sixtysevenlf/dsh-blender-plugin",
+   "zh": "Blender 直连",
+   "p": [
+    "dsh"
+   ],
+   "u": "design",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "15 个模型工具，让 AI 驱动 GUI 版 Blender：视口、镜头、无头 worker、事务回滚。",
+   "who": "用 Blender 做建模或渲染的人",
+   "x": "要装 Blender 本体和对应版本的插件，版本对不上会连不上。",
+   "s": 2446,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "kenryu42/cc-safety-net",
+   "zh": "执行前守卫",
+   "w": "在命令跑起来之前拦住破坏性 Git 和文件操作，顺手盯一下 SSH 密钥、.env 这类文件被谁读了。",
+   "who": "让 AI 直接在自己电脑上跑命令",
+   "p": [
+    "cc",
+    "dsh",
+    "any"
+   ],
+   "u": "review",
+   "h": "dsh-market",
+   "s": 2190,
+   "d": "2026-12-07",
+   "mine": true,
+   "src": "community",
+   "x": "拦截按它的判断走，误伤正常命令时看提示里给的放行办法。"
+  },
+  {
+   "n": "shanliuling/dsh-image-gen",
+   "zh": "图像生成",
+   "p": [
+    "dsh"
+   ],
+   "u": "design",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "在对话里直接生成、编辑、对比图片，内置 500+ 提示词和图库，支持 ComfyUI。",
+   "who": "写文案顺手要配图的人",
+   "x": "接第三方图像模型要另外配 key，免费额度有限。",
+   "s": 2045,
+   "d": "2026-12-04"
+  },
+  {
+   "n": "DDDMUC/dsh-free-search",
+   "zh": "免费搜索",
+   "p": [
+    "dsh"
+   ],
+   "u": "research",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "给 DSH 加一个不用 API key 就能用的联网搜索。",
+   "who": "只想让它能查个东西、不想再注册账号的人",
+   "x": "免 key 的通道通常有频率限制，重活还是配一个正式 key。",
+   "s": 1971,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "ysr666/dsh-vision-router",
+   "zh": "视觉路由",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "给纯文本的 DSH 加一双眼睛：内置免费视觉链，需要时把图转给视觉模型。",
+   "who": "用的模型不支持看图、但经常要贴截图的人",
+   "x": "免费视觉链要排队，急用会等。",
+   "s": 1316,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "op7418/dsh-guizang-design",
+   "zh": "歸藏设计",
+   "p": [
+    "dsh",
+    "cc"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "s": 1217,
+   "d": "2026-11-30",
+   "src": "community",
+   "w": "做图的设计技能：给定主题出视觉方向，含社媒 3:4 组图那套排版。",
+   "who": "要自己出封面、组图，又请不起设计师",
+   "x": "它的审美偏固定风格，做多了几张会看出是同一个模子。"
+  },
+  {
+   "n": "omdsh-dev/dsh-mnemon",
+   "zh": "可组合上下文",
+   "p": [
+    "dsh"
+   ],
+   "u": "memory",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "把上下文拆成可插拔的来源和策略，按视图组合，而不是一股脑塞进提示词。",
+   "who": "上下文老是被撑爆的人",
+   "x": "要自己配策略，默认配置不一定适合你的项目。",
+   "s": 1212,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "omdsh-dev/dsh-browser",
+   "zh": "浏览器接管",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "一个 Chrome 侧边栏扩展，让 DSH 直接操作你的浏览器，不靠截图识别。",
+   "who": "要 AI 帮忙点网页、填表的人",
+   "x": "它能动的就是你登录着的那些账号，权限范围先想清楚。",
+   "s": 1201,
+   "d": "2026-11-22"
+  },
+  {
+   "n": "Electricitysheep/dsh-handbook",
+   "zh": "DSH 手册",
+   "p": [
+    "dsh"
+   ],
+   "u": "list",
+   "h": "list",
+   "src": "community",
+   "w": "从装到写插件的中文手册：安装、插件开发、性能调优、多 agent 实测对比。",
+   "who": "刚上手、想系统看一遍的人",
+   "x": "文档跟着版本走，界面截图容易过时，以官方文档为准。",
+   "s": 1053,
+   "d": "2026-11-04"
+  },
+  {
+   "n": "Han-1413141/dsh-cost-meter",
+   "zh": "花费账本",
+   "w": "记每次会话花了多少、当天累计、预算用了百分之几，能按官方价和峰谷价算。",
+   "who": "想知道钱花在哪了",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "s": 803,
+   "d": "2026-12-07",
+   "mine": true,
+   "src": "community",
+   "x": "金额按它的价格表算，和真实账单会有几毛到几块的差。"
+  },
+  {
+   "n": "dream-num/dsh-univer-office",
+   "zh": "在线 Office",
+   "p": [
+    "dsh"
+   ],
+   "u": "docs",
+   "h": "dsh-market",
+   "src": "bigco",
+   "w": "葡萄城（Univer）做的 Office 插件：表格、文档、演示直接开在 DSH 里。",
+   "who": "不想为看一眼表格再开一个软件的人",
+   "x": "功能比桌面版 Office 少，复杂公式和宏别指望。",
+   "s": 788,
+   "d": "2026-12-07"
+  },
+  {
+   "n": "SAOS-3624/dsh-video-storyboard",
+   "zh": "视频分镜",
+   "w": "把视频按镜头切成一格格分镜图，带序号和时间码，能再放大看某一格。",
+   "who": "要从视频里抽画面、或让 AI 看懂视频",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "s": 630,
+   "d": "2026-12-06",
+   "mine": true,
+   "src": "community",
+   "x": "抽帧要把整段视频读一遍，长视频等得久。"
+  },
+  {
+   "n": "xiajiajun516/dsh-config-manager",
+   "zh": "配置备份迁移",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "src": "community",
+   "w": "把 DSH 的整套配置导出、导入、迁移、同步，换机器不用重配一遍。",
+   "who": "经常换机器、或者配置被改坏过的人",
+   "x": "导入会整体覆盖现有配置，先导出一份再做。",
+   "s": 425,
+   "d": "2026-12-06"
+  },
+  {
+   "n": "MJorgin/dsh-media-skills",
+   "zh": "免费读写图",
+   "w": "让 DSH 能看图、也能生图，走免费渠道。",
+   "who": "用的模型不带视觉",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "s": 30,
+   "d": "2026-11-06",
+   "mine": true,
+   "src": "community",
+   "x": "走免费渠道，排队时慢；生成的图存在本地目录，别乱删。"
+  },
+  {
+   "n": "anywhere-labs/dsh-desktop",
+   "zh": "DSH 桌面端",
+   "w": "给 DSH 插件生态做的桌面客户端，把各类插件装进一个桌面里用。",
+   "who": "想在电脑上把 DSH 当主力工具，而不是开终端敲命令",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "它本身也是个插件宿主，装完先把常用的几个装上再谈体验。",
+   "s": 37441,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "deepseek-ai/dsh-superagent-prototype",
+   "zh": "DSH 官方 Agent 原型",
+   "w": "官方放出的自主智能体实验原型，演示多步任务怎么自己拆。",
+   "who": "想研究 DSH 的 Agent 能跑到什么程度",
+   "p": [
+    "dsh"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "是原型不是成品，接口会变，别直接放进生产流程。",
+   "s": 25312,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "dsh-tauri/deepseek-harness-desktop",
+   "zh": "DSH Tauri 桌面版",
+   "w": "用 Tauri 重写的 DSH 桌面端，装完不用自己配环境。",
+   "who": "嫌命令行配置麻烦、想要双击即开的人",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "和官方桌面端不是同一个项目，插件兼容性要自己试。",
+   "s": 3825,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "jackwener/DSH-Android",
+   "zh": "DSH 安卓版",
+   "w": "把 DSH 引擎打进 APK，手机上免 ROOT 免装 Termux 就能跑。",
+   "who": "想在手机上直接用 DSH",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "手机内存有限，跑大任务容易被杀后台。",
+   "s": 1173,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "kelai141/dsh-mobile-apk",
+   "zh": "DSH 手机壳",
+   "w": "安卓壳方案：WebView 界面 + 内嵌 Termux 运行时快照，解压即跑。",
+   "who": "想在自己手机上本地跑 DSH 的人",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "内嵌运行时占空间，装之前先腾出几个 G。",
+   "s": 1191,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "MerZlin/dsh-pet-indesktop",
+   "zh": "DSH 桌宠",
+   "w": "把 DSH 状态做成桌面宠物，在 Win/Linux/Mac 上跟着你干活。",
+   "who": "想让 DSH 有点存在感、顺便看运行状态",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "从别的项目移植来的，某些系统上可能要点兼容设置。",
+   "s": 3442,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Small-tailqwq/dsh-deep-whale",
+   "zh": "鲸鱼娘皮肤",
+   "w": "给 DSH 换一套鲸鱼娘主题皮肤，界面元素整体替换。",
+   "who": "看腻了默认界面、想换个风格",
+   "p": [
+    "dsh"
+   ],
+   "u": "design",
+   "h": "dsh-market",
+   "x": "皮肤只改外观，不影响功能；版本更新后可能要等作者适配。",
+   "s": 3182,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Ebony-Vinyl/EAC-design-world",
+   "zh": "EAC 设计世界",
+   "w": "DSH 里的本地视频制作与设计插件：多轨剪辑、模板、原生预览画布。",
+   "who": "要在 DSH 里直接做视频和设计稿",
+   "p": [
+    "dsh"
+   ],
+   "u": "design",
+   "h": "dsh-market",
+   "x": "渲染吃显卡，老机器上预览会卡。",
+   "s": 2065,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "woniuniuniu/dsh-media-desk",
+   "zh": "自媒体工作台",
+   "w": "一句话记灵感，自动生成脚本、封面、配图和分镜。",
+   "who": "做自媒体、需要批量产出内容",
+   "p": [
+    "dsh"
+   ],
+   "u": "docs",
+   "h": "dsh-market",
+   "x": "生成的图要自己挑，别直接发。",
+   "s": 1894,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "c1overzz/dsh-bili-scroll",
+   "zh": "B 站日报",
+   "w": "每天替你刷一轮 B 站，读字幕挑出值得看的，写一份日报并 @ 你。",
+   "who": "想跟进 B 站内容但没时间刷",
+   "p": [
+    "dsh"
+   ],
+   "u": "research",
+   "h": "dsh-market",
+   "x": "依赖 B 站页面结构，改版时可能失效。",
+   "s": 1507,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Alterssss/dsh-bili-whale",
+   "zh": "B 站鲸鱼助手",
+   "w": "按你的作息刷 B 站、看视频、写日记，把值得的一并推给你。",
+   "who": "想让 AI 替自己筛内容",
+   "p": [
+    "dsh"
+   ],
+   "u": "research",
+   "h": "dsh-market",
+   "x": "和同类 B 站插件功能重叠，选一个就够。",
+   "s": 1187,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ZSeven-W/dsh-game-studio",
+   "zh": "一句话做游戏",
+   "w": "在 DSH 里描述一句小游戏，直接生成并当场试玩。",
+   "who": "想快速验证游戏点子",
+   "p": [
+    "dsh"
+   ],
+   "u": "code",
+   "h": "dsh-market",
+   "x": "生成的是小型原型，复杂玩法还得自己改代码。",
+   "s": 1183,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "liangmianya/dsh-synapse",
+   "zh": "非线性对话工作区",
+   "w": "把对话做成可拖拽的画布，分支和上下文一眼看清。",
+   "who": "对话一长就乱、需要理清思路的人",
+   "p": [
+    "dsh"
+   ],
+   "u": "memory",
+   "h": "dsh-market",
+   "x": "画布节点多了会卡，定期归档。",
+   "s": 1175,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "AdamPlatin123/dsh-plugin-radar",
+   "zh": "插件雷达",
+   "w": "扫描 DSH 插件生态，帮你发现有哪些插件值得装。",
+   "who": "不知道插件市场里哪些好用",
+   "p": [
+    "dsh"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "只是索引，具体质量还得自己看。",
+   "s": 1509,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "flizzywine/dsh-tavern",
+   "zh": "Agent 酒馆",
+   "w": "基于 DSH 的角色扮演酒馆，兼容 SillyTavern 人物卡，导入就能玩。",
+   "who": "玩角色扮演、想用自己的人物卡",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "内容由卡片决定，注意别导入来路不明的卡。",
+   "s": 1921,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "yjh051108/dsh-routing-suite",
+   "zh": "路由套件",
+   "w": "给 DSH 装模型路由：按任务类型把请求分给不同模型。",
+   "who": "同时接了好几家模型、想按需分流",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "路由规则要自己调，默认配置不一定省钱。",
+   "s": 6994,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "dingminhua/dsh-connect-workbuddy",
+   "zh": "接 WorkBuddy",
+   "w": "把本地已登录的 WorkBuddy 模型接进 DSH 使用。",
+   "who": "有 WorkBuddy 账号、想在 DSH 里复用",
+   "p": [
+    "dsh"
+   ],
+   "u": "tool",
+   "h": "dsh-market",
+   "x": "依赖对方登录态，对方改协议就可能断。",
+   "s": 2374,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "multica-ai/andrej-karpathy-skills",
+   "zh": "Karpathy 编码规范",
+   "w": "一份 CLAUDE.md，把 Karpathy 的编码习惯直接灌给 AI。",
+   "who": "嫌 AI 写的代码太啰嗦、想让它更像老手",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "风格偏简洁，团队有自己的规范时别直接用。",
+   "s": 239425,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "anthropics/claude-plugins-official",
+   "zh": "Claude 官方插件目录",
+   "w": "Anthropic 官方维护的插件索引，收录经过筛选的插件。",
+   "who": "怕装到野插件、想先从官方认证的开始",
+   "p": [
+    "cc"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "收录不代表都适合你，按需挑。",
+   "s": 49424,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "coreyhaines31/marketingskills",
+   "zh": "营销技能包",
+   "w": "给 AI 装上营销脑子：转化率、文案、落地页都有对应套路。",
+   "who": "做增长、写文案、需要 AI 给出可执行建议",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "偏欧美营销语境，国内平台要自己换算。",
+   "s": 65172,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "MemPalace/mempalace",
+   "zh": "长期记忆系统",
+   "w": "给 AI 装一个可检索的长期记忆，跨会话记住你之前说过的事。",
+   "who": "受够了每次都要重新交代背景",
+   "p": [
+    "mcp"
+   ],
+   "u": "memory",
+   "h": "mcp",
+   "x": "会存对话内容，敏感项目别开。",
+   "s": 60877,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "code-yeongyu/oh-my-openagent",
+   "zh": "关键词触发器",
+   "w": "在提示词里打一个关键词，就切换成一整套预设工作流。",
+   "who": "常用固定几种任务、懒得每次写长提示词",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "tool",
+   "h": "skill-dir",
+   "x": "关键词和自然语言撞车时可能误触发。",
+   "s": 71370,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "VoltAgent/awesome-openclaw-skills",
+   "zh": "OpenClaw 技能合集",
+   "w": "五千多个 OpenClaw 技能的整理索引，按用途分好类。",
+   "who": "想一次看全 OpenClaw 生态能干什么",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "数量大质量参差，别一次装太多。",
+   "s": 54165,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "sickn33/agentic-awesome-skills",
+   "zh": "Agent 技能合集",
+   "w": "三千多个可复用技能的清单，覆盖 Claude Code、Codex、Cursor。",
+   "who": "找现成技能但不知道从哪翻",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "是索引不是安装包，点进去还得各自装。",
+   "s": 51126,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "headroomlabs-ai/headroom",
+   "zh": "上下文压缩",
+   "w": "在内容进模型之前压缩工具输出、日志和检索块，省上下文。",
+   "who": "长会话老是爆上下文、又不想丢信息",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "压缩会丢细节，关键代码别走它。",
+   "s": 81726,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "rtk-ai/rtk",
+   "zh": "token 压缩器",
+   "w": "命令行代理，把常见开发操作的 token 消耗砍掉一大半。",
+   "who": "按量付费、心疼 token",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "改写了请求内容，出问题时先关了它再排查。",
+   "s": 89161,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "sansan0/TrendRadar",
+   "zh": "舆情雷达",
+   "w": "多平台热点监测，用 AI 汇总趋势并推送到你手机上。",
+   "who": "做内容、需要盯热点",
+   "p": [
+    "mcp"
+   ],
+   "u": "research",
+   "h": "mcp",
+   "x": "抓取依赖各平台页面结构，改版会失效。",
+   "s": 64210,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "morluto/rea",
+   "zh": "逆向工程 MCP",
+   "w": "给 AI 装上一整套逆向工具：反编译、调试、二进制分析都能调。",
+   "who": "做安全研究、需要 AI 帮你读二进制",
+   "p": [
+    "mcp"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "权限很大，别在不受控的目标上跑。",
+   "s": 493407,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "cheaper-inference/OmniRoute",
+   "zh": "模型路由",
+   "w": "把几百家模型服务统一成一个入口，按价格和可用性自动选。",
+   "who": "接了一堆模型 Key、想省钱又不想手工切",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "路由策略要自己看，默认不一定最优。",
+   "s": 92952,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "router-for-me/CLIProxyAPI",
+   "zh": "统一 API 代理",
+   "w": "把 Codex、Claude Code 等命令行工具的接口统一成一套。",
+   "who": "想在多个 CLI 之间复用同一套配置",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "属于中间层，出问题要逐层排查。",
+   "s": 60280,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "paperclipai/paperclip",
+   "zh": "Agent 管理器",
+   "w": "一个台面管理你所有的 agent，看状态、切任务、统一入口。",
+   "who": "同时开了好几个 agent 顾不过来",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "只是管理界面，agent 本身还得各自配。",
+   "s": 120439,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "herdrdev/herdr",
+   "zh": "Agent 运行时",
+   "w": "给编码 agent 用的运行时，负责进程、会话和工具调用的调度。",
+   "who": "想让 agent 长期跑、不中断",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "偏底层，普通用户直接用平台自带运行时就行。",
+   "s": 54813,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "tt-a1i/archify",
+   "zh": "想法转图",
+   "w": "把一段想法、计划或代码库转成可交互的结构图。",
+   "who": "讲解架构、需要一张能点的图",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "图是示意，复杂系统仍需人工校对。",
+   "s": 106212,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Egonex-AI/Understand-Anything",
+   "zh": "代码变教学图",
+   "w": "把代码转成带讲解的图，目标是让人看懂而不是好看。",
+   "who": "接手陌生项目、想快速摸清结构",
+   "p": [
+    "any"
+   ],
+   "u": "debug",
+   "h": "skill-dir",
+   "x": "生成的图要对着代码核一遍。",
+   "s": 95895,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "career-ops-hq/career-ops",
+   "zh": "求职助手",
+   "w": "替你扫岗位、按匹配度排序，并帮你改简历投递。",
+   "who": "正在找工作、想批量筛岗位",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "投递前一定自己再看一遍，别让它盲投。",
+   "s": 87357,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "hugohe3/ppt-master",
+   "zh": "PPT 生成",
+   "w": "把文档或一个主题直接生成能编辑的原生 PowerPoint 文件。",
+   "who": "要做汇报、不想从空白页开始",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "tool",
+   "x": "版式能用，但配色和措辞建议再改一遍。",
+   "s": 83284,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "aaif-goose/goose",
+   "zh": "Goose",
+   "w": "可扩展的开源 AI agent，靠插件加能力，不绑定单一模型。",
+   "who": "想要一个能自己拼装能力的 agent",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "扩展生态还在长，插件质量差异大。",
+   "s": 57441,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "pingdotgg/t3code",
+   "zh": "手机控 Agent",
+   "w": "在手机上远程查看和指挥 Claude Code、Codex 干活。",
+   "who": "AI 跑长任务时人不在电脑前",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "需要本机开服务端，注意局域网暴露范围。",
+   "s": 93270,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "BigPizzaV3/CodexPlusPlus",
+   "zh": "Codex 增强",
+   "w": "给 Codex 加功能：更顺的会话管理、更好的输出处理。",
+   "who": "天天用 Codex、嫌原生功能够用但不好用",
+   "p": [
+    "codex"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "跟随上游版本更新，升级后可能要等适配。",
+   "s": 33568,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "voyager-crew/voyager",
+   "zh": "网页端增强套件",
+   "w": "给 Gemini、Claude、ChatGPT 网页版加增强功能。",
+   "who": "主要在浏览器里用 AI、想要更顺手",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "改的是第三方页面，对方改版就会失效。",
+   "s": 20871,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "shanraisshan/claude-code-best-practice",
+   "zh": "Claude Code 实践手册",
+   "w": "从随手提问到工程化使用的实践总结，配例子。",
+   "who": "用了很久但只会简单对话",
+   "p": [
+    "cc"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "是经验总结，不是可直接装的功能。",
+   "s": 69757,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "github/awesome-copilot",
+   "zh": "Copilot 规则库",
+   "w": "微软维护的 Copilot 指令、agent 与技能模板合集。",
+   "who": "想让 Copilot 按团队规范干活",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "模板很多，按语言挑，别一次全装。",
+   "s": 41946,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "PatrickJS/awesome-cursorrules",
+   "zh": "Cursor 规则大全",
+   "w": "几百份 Cursor 规则文件，按框架和语言分好。",
+   "who": "用 Cursor 但 AI 老写跑偏",
+   "p": [
+    "cursor"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "规则越多越慢，只留当前项目用得上的。",
+   "s": 41221,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "AgriciDaniel/claude-seo",
+   "zh": "SEO 技能包",
+   "w": "给 AI 装 SEO 脑子：站点体检、关键词、结构化数据都给方案。",
+   "who": "做独立站、需要有人盯搜索排名",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "建议只看诊断，改动自己确认后再上。",
+   "s": 35149,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "alchaincyf/nuwa-skill",
+   "zh": "思维蒸馏",
+   "w": "把某个人的思维方式、决策习惯和表达风格提炼成可复用技能。",
+   "who": "想学某位高手的判断方式",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "memory",
+   "h": "skill-dir",
+   "x": "提炼结果取决于素材质量，别拿它替代自己的判断。",
+   "s": 40014,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "alchaincyf/huashu-design",
+   "zh": "话术设计",
+   "w": "在 agent 里说一句需求，直接拿回能交付的网页或海报设计。",
+   "who": "要出设计稿但没有设计师",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "出的是可改的初稿，品牌规范还得自己对。",
+   "s": 31917,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "mukul975/Anthropic-Cybersecurity-Skills",
+   "zh": "安全技能集",
+   "w": "八百多条结构化安全技能，覆盖防护、审计和响应。",
+   "who": "做安全建设、要给 AI 立规矩",
+   "p": [
+    "any"
+   ],
+   "u": "review",
+   "h": "skill-dir",
+   "x": "偏防御视角，别当成攻击工具用。",
+   "s": 37294,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "zhaoxuya520/reverse-skill",
+   "zh": "逆向技能",
+   "w": "让 AI 按流程做授权范围内的逆向与协议分析。",
+   "who": "做兼容性研究、需要读懂别人家的二进制",
+   "p": [
+    "any"
+   ],
+   "u": "debug",
+   "h": "skill-dir",
+   "x": "只在你有授权的目标上用。",
+   "s": 45944,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Donchitos/Claude-Code-Game-Studios",
+   "zh": "游戏工作室",
+   "w": "把 Claude Code 变成一条游戏生产线：策划、关卡、代码、测试都有人管。",
+   "who": "想一个人做独立游戏",
+   "p": [
+    "cc"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "生成的是原型级内容，玩法和手感仍要自己调。",
+   "s": 42582,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "freestylefly/awesome-gpt-image-2",
+   "zh": "生图提示词库",
+   "w": "五百多条生图提示词和案例，中文为主。",
+   "who": "用 AI 出图但不会写提示词",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "list",
+   "x": "案例里的风格词要按模型替换。",
+   "s": 36495,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "linshenkx/prompt-optimizer",
+   "zh": "提示词优化器",
+   "w": "把一句粗糙的需求改写成结构清晰的提示词。",
+   "who": "总觉得自己问得不够清楚",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "tool",
+   "x": "改写会加约束，可能偏离你原本的意图。",
+   "s": 43364,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "dair-ai/Prompt-Engineering-Guide",
+   "zh": "提示词工程指南",
+   "w": "系统讲提示词技巧的教程，配论文和可跑示例。",
+   "who": "想把提示词从碰运气变成工程",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "英文为主，配翻译工具看。",
+   "s": 80648,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "topoteretes/cognee",
+   "zh": "AI 记忆平台",
+   "w": "给 agent 装可检索的长期记忆，支持图谱式关联。",
+   "who": "要让 AI 记住大量前情",
+   "p": [
+    "mcp"
+   ],
+   "u": "memory",
+   "h": "mcp",
+   "x": "建索引要花时间，小项目不必上。",
+   "s": 33893,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "mksglu/context-mode",
+   "zh": "上下文隔离",
+   "w": "把工具输出挡在上下文外，需要时再取。",
+   "who": "长任务老是爆上下文",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "隔离后模型看不到细节，取用要主动。",
+   "s": 35117,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "DayuanJiang/next-ai-draw-io",
+   "zh": "对话画图",
+   "w": "用聊天的方式画和改 draw.io 流程图。",
+   "who": "要画架构图但懒得拖拽",
+   "p": [
+    "mcp"
+   ],
+   "u": "design",
+   "h": "mcp",
+   "x": "复杂图仍要自己收尾排版。",
+   "s": 37447,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "iOfficeAI/OfficeCLI",
+   "zh": "Office 命令行",
+   "w": "用命令行读写 Excel、Word、PPT，方便 agent 批量处理。",
+   "who": "要让 AI 直接改表格和文档",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "tool",
+   "x": "格式复杂的老文档可能丢样式。",
+   "s": 33845,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "googleworkspace/cli",
+   "zh": "谷歌办公 CLI",
+   "w": "在终端操作 Gmail、Drive、日历等谷歌办公套件。",
+   "who": "想让 agent 接管邮箱和日程",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "tool",
+   "x": "需要授权，注意别把权限开太大。",
+   "s": 32676,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "atuinsh/atuin",
+   "zh": "Atuin 历史",
+   "w": "把 shell 历史加密同步，还能搜 agent 的会话记录。",
+   "who": "想复用以前敲过的命令",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "默认会上传加密后的历史，介意就只开本地。",
+   "s": 32960,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "jackwener/OpenCLI",
+   "zh": "网站变 CLI",
+   "w": "把任意网站变成命令行工具，带着登录态自动操作。",
+   "who": "想批量处理网页上的重复操作",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "用你自己的登录态操作，注意账号安全。",
+   "s": 32645,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "koala73/worldmonitor",
+   "zh": "全球情报看板",
+   "w": "实时汇总全球新闻和事件，给 agent 当情报源。",
+   "who": "要盯国际动态做判断",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "tool",
+   "x": "信息未经过事实核查，结论要自己验。",
+   "s": 91671,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ruvnet/ruflo",
+   "zh": "Agent Harness",
+   "w": "部署多智能体协同的运行时，负责任务分发。",
+   "who": "要跑多个 agent 协作",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "配置复杂，先用官方示例跑通再改。",
+   "s": 83276,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "codewhale-hq/Codewhale",
+   "zh": "Codewhale",
+   "w": "Rust 写的开源编码 agent，终端和网页都能用。",
+   "who": "想要一个轻量本地编码代理",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "生态比主流工具小，插件少。",
+   "s": 41224,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "can1357/oh-my-pi",
+   "zh": "Oh My Pi",
+   "w": "把 IDE 接到编码 agent 上，改完立刻看到效果。",
+   "who": "想让 AI 直接在自己编辑器里改",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "强依赖 IDE 插件版本，升级时留意。",
+   "s": 40750,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Twigpine/openclaude",
+   "zh": "OpenClaude",
+   "w": "开源实现，能接不同模型跑类似 Claude 的体验。",
+   "who": "想换模型又不想换工作流",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "不同模型能力差异大，提示词要重调。",
+   "s": 34689,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "QwenLM/qwen-code",
+   "zh": "Qwen Code",
+   "w": "通义官方的命令行编码 agent。",
+   "who": "主要用国产模型写代码",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "中文场景表现好，冷门库仍可能编。",
+   "s": 31210,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "nanocoai/nanoclaw",
+   "zh": "Nanoclaw",
+   "w": "自托管的常驻 AI 助手，一直在后台待命。",
+   "who": "想要随叫随到的个人助理",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "长期在线会持续消耗额度。",
+   "s": 31234,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "hindsightai/hindsight",
+   "zh": "会学习的记忆",
+   "w": "Agent 记忆层，会从历史交互里自己总结规律。",
+   "who": "受够了 AI 每次都不长记性",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "自动总结可能记错，关键事实要人工纠正。",
+   "s": 66805,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "TencentCloud/TencentDB-Agent-Memory",
+   "zh": "团队级记忆",
+   "w": "腾讯云出的团队共享记忆库，多人共用一套上下文。",
+   "who": "团队一起用 agent、需要共享前情",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "多人写入容易冲突，建议定好命名约定。",
+   "s": 31404,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "HKUDS/DeepTutor",
+   "zh": "私人辅导",
+   "w": "按你的水平长期跟踪的个性化学习助教。",
+   "who": "想有人盯着自己学下去",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "tool",
+   "x": "学习计划要自己校准，别全交给它。",
+   "s": 66438,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "zhayujie/CowAgent",
+   "zh": "CowAgent",
+   "w": "开源个人 AI 助手，接微信等渠道就能用。",
+   "who": "想在聊天软件里直接使唤 AI",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "接第三方渠道有封号风险，用小号试。",
+   "s": 48279,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "AstrBotDevs/AstrBot",
+   "zh": "AstrBot",
+   "w": "多平台机器人框架，一套代码接多个聊天平台。",
+   "who": "想自己搭个 AI 机器人",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "插件质量参差，装前看更新日期。",
+   "s": 48139,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "bojieli/ai-agent-book",
+   "zh": "AI Agent 书",
+   "w": "《深入理解 AI Agent》开源全文，讲原理和工程实践。",
+   "who": "想系统搞懂 Agent 怎么设计",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "偏理论，配合作者代码一起看。",
+   "s": 61075,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "patchy631/ai-engineering-hub",
+   "zh": "AI 工程教程",
+   "w": "大模型、RAG 和实际落地的教程合集，配可跑代码。",
+   "who": "要从调 API 进阶到做系统",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "示例多为英文数据，换中文要先试分词。",
+   "s": 42329,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "multica-ai/multica",
+   "zh": "团队工作台",
+   "w": "把多个编码 agent 放进同一个工作台协作。",
+   "who": "团队里多人多 agent 一起干活",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "协作冲突要定规则，否则会互相覆盖。",
+   "s": 59572,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Wei-Shaw/sub2api",
+   "zh": "订阅转 API",
+   "w": "把各家订阅额度统一转成 API 给工具用。",
+   "who": "买了订阅但工具只认 API",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "各平台条款不同，自行确认是否允许。",
+   "s": 47143,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "yetone/magpie",
+   "zh": "额度池",
+   "w": "把多个订阅的额度汇成一个池子按需分配。",
+   "who": "订阅开多了用不完、又常常不够",
+   "p": [
+    "cc"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "属灰色用法，平台改规则就可能失效。",
+   "s": 46899,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "decolua/9router",
+   "zh": "编码路由",
+   "w": "给编码工具做多模型路由，按可用性和价格分流。",
+   "who": "想省钱又不想手动切模型",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "路由失败时要能快速切回直连。",
+   "s": 33273,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "tashfeenahmed/freellmapi",
+   "zh": "免费模型 API",
+   "w": "聚合几十家免费额度，统一成一个接口。",
+   "who": "想少花钱试各种模型",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "免费额度随时变化，别用在关键流程上。",
+   "s": 63527,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "stablyai/orca",
+   "zh": "Bot 舰队",
+   "w": "用你自己的订阅额度批量跑一群 bot 干活。",
+   "who": "要并行处理很多小任务",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "并发高容易撞限流，先小规模试。",
+   "s": 165978,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "msitarzewski/agency-agents",
+   "zh": "AI 公司",
+   "w": "一套角色化 agent：前端、后端、设计、运营各司其职。",
+   "who": "想体验多角色协作开发",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "skill-dir",
+   "x": "角色越多越烧 token，先挑两三个用。",
+   "s": 173647,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "shareAI-lab/learn-claude-code",
+   "zh": "拆解 Claude Code",
+   "w": "从零复刻一个类 Claude Code 的最小实现，逐行讲解。",
+   "who": "想搞懂编码 agent 内部怎么转",
+   "p": [
+    "cc"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "是教学实现，功能不全，别拿去替代真工具。",
+   "s": 81446,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "iOfficeAI/AionUi",
+   "zh": "AionUi",
+   "w": "常驻式协作界面，把多个 agent 放在一个台面上轮流用。",
+   "who": "长期开着一堆 agent 协同工作",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "常驻会一直吃资源，闲置时记得关。",
+   "s": 34725,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "KKKKhazix/khazix-skills",
+   "zh": "卡兹克技能集",
+   "w": "数字生命卡兹克开源的技能合集，偏中文内容创作场景。",
+   "who": "做中文内容、想抄现成工作流",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "作者个人风格强，按自己场景改。",
+   "s": 22868,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "jnMetaCode/agency-agents-zh",
+   "zh": "中文专家角色库",
+   "w": "277 个即插即用的中文专家角色，覆盖各行业。",
+   "who": "想让 AI 扮演特定行业专家",
+   "p": [
+    "cc",
+    "cursor"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "角色多，按需取用，别全开。",
+   "s": 22593,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "composio-community/awesome-codex-skills",
+   "zh": "Codex 技能清单",
+   "w": "精选的 Codex 实用技能索引。",
+   "who": "刚上手 Codex、不知道装什么",
+   "p": [
+    "codex"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "清单会滞后于生态，装前看更新日期。",
+   "s": 17548,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "google-labs-code/stitch-skills",
+   "zh": "Stitch 技能库",
+   "w": "谷歌实验室出的 Agent Skills 库，偏界面生成流程。",
+   "who": "想让 AI 按设计规范产出界面",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "偏 Google 设计语言，换成自家规范要改。",
+   "s": 17345,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "backnotprop/plannotator",
+   "zh": "计划评审台",
+   "w": "agent 动手前先把计划摊开给你改，改完再执行。",
+   "who": "怕 AI 一上来就乱改代码",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "review",
+   "h": "skill-dir",
+   "x": "会多一道确认，急性子会觉得慢。",
+   "s": 16943,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "nidhinjs/prompt-master",
+   "zh": "提示词写手",
+   "w": "一个专门帮你把需求写成精确提示词的技能。",
+   "who": "描述需求总是说不清",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "它写出来的词仍要按你的上下文微调。",
+   "s": 16728,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ConardLi/garden-skills",
+   "zh": "ConardLi 技能集",
+   "w": "中文前端作者开源的技能合集，偏工程与设计。",
+   "who": "前端方向、想用中文技能",
+   "p": [
+    "cc",
+    "cursor"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "部分技能绑定特定框架版本。",
+   "s": 16435,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "travisvn/awesome-claude-skills",
+   "zh": "Claude 技能精选",
+   "w": "社区维护的 Claude 技能索引，按用途分类。",
+   "who": "想找现成技能但不知从哪翻",
+   "p": [
+    "cc"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "是索引不是安装包，点进去各自装。",
+   "s": 16035,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Imbad0202/academic-research-skills-codex",
+   "zh": "学术研究技能",
+   "w": "面向论文写作与文献梳理的 Codex 技能套件。",
+   "who": "写论文、要做文献综述",
+   "p": [
+    "codex"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "引用一定要自己核，模型会编参考文献。",
+   "s": 15621,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "OrchestratorInc/agent-orchestrator",
+   "zh": "Agent 编排",
+   "w": "统一规划、运行和监视一群 agent。",
+   "who": "任务多到一个人盯不过来",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "编排出错时排查链路较长。",
+   "s": 15589,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "yusufkaraaslan/Skill_Seekers",
+   "zh": "文档转技能",
+   "w": "把文档站和仓库自动转成可调用的技能包。",
+   "who": "想把自己的文档变成 AI 能力",
+   "p": [
+    "mcp"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "抓站点要遵守对方条款。",
+   "s": 15429,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "NevaMind-AI/memU",
+   "zh": "跨端记忆",
+   "w": "一套记忆数据在不同 agent 之间共用。",
+   "who": "多个工具切换、前情总断",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "记忆质量取决于写入规则，先定结构。",
+   "s": 14671,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "HKUSTDial/Supervisor-Skills",
+   "zh": "科研导师技能",
+   "w": "把带博士生那套经验拆成可调用技能：选题到投稿。",
+   "who": "第一次写论文、需要有人带流程",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "建议当检查清单用，别当导师替代品。",
+   "s": 14491,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "EverMind-AI/EverOS",
+   "zh": "便携记忆层",
+   "w": "一层可迁移的记忆，换 agent 也不丢上下文。",
+   "who": "经常换工具、不想每次重新交代",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "迁移时注意格式兼容。",
+   "s": 14074,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "gamedev-skills/awesome-gamedev-agent-skills",
+   "zh": "游戏开发技能",
+   "w": "79 个游戏开发相关技能，给编码 agent 用。",
+   "who": "做独立游戏、想让 AI 懂引擎",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "按引擎挑，混用会让风格打架。",
+   "s": 13930,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "modelcontextprotocol/typescript-sdk",
+   "zh": "MCP 官方 SDK",
+   "w": "写 MCP 服务器的官方 TypeScript 库。",
+   "who": "想自己做一个 MCP 工具",
+   "p": [
+    "mcp"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "协议在演进，注意对齐版本。",
+   "s": 13887,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "mrexodia/ida-pro-mcp",
+   "zh": "IDA 逆向 MCP",
+   "w": "把 IDA Pro 接到 AI 上，让它帮你读反汇编。",
+   "who": "做逆向、想省掉手工翻函数",
+   "p": [
+    "mcp"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "需要正版 IDA；只分析你有权限的目标。",
+   "s": 13717,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "microsoft/mcp-for-beginners",
+   "zh": "MCP 入门课",
+   "w": "微软出的 MCP 教程，从概念到写第一个服务器。",
+   "who": "想搞懂 MCP 到底是什么",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "课程更新快，示例代码以仓库最新为准。",
+   "s": 17822,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "apify/apify-mcp-server",
+   "zh": "Apify 抓取 MCP",
+   "w": "让 AI 调用 Apify 上的现成爬虫抓网页数据。",
+   "who": "要结构化抓取、又不想自己写爬虫",
+   "p": [
+    "mcp"
+   ],
+   "u": "research",
+   "h": "mcp",
+   "x": "多数爬虫按次计费。",
+   "s": 19837,
+   "d": "",
+   "src": "bigco"
+  },
+  
+  {
+   "n": "hangwin/mcp-chrome",
+   "zh": "浏览器 MCP",
+   "w": "通过扩展把真实浏览器交给 AI 操作。",
+   "who": "要让 AI 点开自己常用的网页",
+   "p": [
+    "mcp"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "浏览器里有你的登录态，注意授权范围。",
+   "s": 12578,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "browser-use/browser-harness",
+   "zh": "真实浏览器接管",
+   "w": "让编码 agent 直接用你本机浏览器，带着登录态干活。",
+   "who": "要操作需要登录的后台",
+   "p": [
+    "cc",
+    "codex",
+    "cursor"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "等于把浏览器权限交给 AI，别在敏感账号上用。",
+   "s": 19417,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Jeffallan/claude-skills",
+   "zh": "全栈技能包",
+   "w": "72 个全栈开发技能，从建表到部署都覆盖。",
+   "who": "一个人做完整项目",
+   "p": [
+    "cc"
+   ],
+   "u": "code",
+   "h": "skill-dir",
+   "x": "技能多会互相抢触发词，按项目挑。",
+   "s": 12630,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ChenLiu-1996/figures4papers",
+   "zh": "论文配图脚本",
+   "w": "做论文插图的 Python 脚本合集，出图规范。",
+   "who": "写论文、要出出版级图",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "tool",
+   "x": "期刊格式要求不同，字号和线宽要改。",
+   "s": 12951,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "kangarooking/cangjie-skill",
+   "zh": "内容蒸馏",
+   "w": "把书、长视频、播客蒸馏成可执行的技能。",
+   "who": "想把看到的干货沉淀成能力",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "蒸馏会丢细节，原资料留一份。",
+   "s": 13634,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "helloianneo/ian-xiaohei-illustrations",
+   "zh": "小黑配图",
+   "w": "生成 16:9 白底手绘风配图，带少量彩色批注。",
+   "who": "写公众号、需要统一风格插图",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "风格固定，换风格要改提示词。",
+   "s": 13484,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "genspark-ai/genoffice",
+   "zh": "开源 Office",
+   "w": "文档、表格、幻灯片的开源 AI 办公套件。",
+   "who": "想要能自己部署的 Office",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "tool",
+   "x": "复杂排版兼容性一般。",
+   "s": 13510,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "latent-spaces/brag",
+   "zh": "成果包装",
+   "w": "把你做完的项目自动整理成能拿得出手的介绍。",
+   "who": "做完东西不会写总结",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "会美化，数字和成果自己核对。",
+   "s": 23761,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "teng-lin/notebooklm-py",
+   "zh": "NotebookLM 接口",
+   "w": "非官方 API，让 agent 操作 NotebookLM 做资料问答。",
+   "who": "想批量喂资料做知识整理",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "非官方接口，随时可能失效。",
+   "s": 20528,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "NanmiCoder/cc-haha",
+   "zh": "本地工作台",
+   "w": "本地优先的桌面工作台，多个 agent 并排跑。",
+   "who": "想在一屏里管好几个 agent",
+   "p": [
+    "cc"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "多 agent 同开很吃内存。",
+   "s": 15771,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Jakeschincariol/instagram-agent-skill",
+   "zh": "IG 运营技能",
+   "w": "十三个技能组成一条 Instagram 内容生产线。",
+   "who": "做海外社媒、要稳定出内容",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "平台风控严格，发布频率别太高。",
+   "s": 12670,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "langgptai/LangGPT",
+   "zh": "结构化提示词",
+   "w": "用模板语言写提示词，让角色和规则清晰可复用。",
+   "who": "想沉淀一套自己的提示词体系",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "list",
+   "x": "模板规整但偏长，简单任务别过度套。",
+   "s": 12782,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "dottxt-ai/outlines",
+   "zh": "结构化输出",
+   "w": "让模型严格按 JSON 或正则格式吐结果。",
+   "who": "要把模型输出直接喂给程序",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "约束太紧会降低生成质量。",
+   "s": 16039,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "dipakkr/awesome-ai-engineering",
+   "zh": "AI 工程资源",
+   "w": "AI 工程方向的学习资源与工具清单。",
+   "who": "想系统补 AI 工程这一块",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "按需取用，别指望一条路走完。",
+   "s": 22697,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+   "zh": "生图提示词库",
+   "w": "大量可复用的生图提示词与效果对照。",
+   "who": "出图总差口气、想找参考",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "list",
+   "x": "提示词绑模型版本，换模型要重调。",
+   "s": 13962,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "liketrek/TREK",
+   "zh": "旅行规划 MCP",
+   "w": "给 AI 接上行程规划和地点数据，直接出可执行行程。",
+   "who": "做旅行计划不想来回查",
+   "p": [
+    "mcp"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "实时价格和开放时间仍需自己确认。",
+   "s": 16223,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "MODSetter/SurfSense",
+   "zh": "私有文档问答",
+   "w": "断网也能用的私有 AI 文档助手，数据不出本机。",
+   "who": "处理机密资料、不能上云",
+   "p": [
+    "mcp"
+   ],
+   "u": "research",
+   "h": "mcp",
+   "x": "本地模型效果弱于云端，先试再定。",
+   "s": 17444,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "plandex-ai/plandex",
+   "zh": "Plandex",
+   "w": "面向大工程的编码 agent，能跨多文件长任务推进。",
+   "who": "改的是几十个文件的大重构",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "长任务要盯着，跑偏了回滚成本高。",
+   "s": 15934,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "e2b-dev/E2B",
+   "zh": "E2B 沙箱",
+   "w": "给 AI 一个安全的代码执行环境，随便跑不怕搞坏本机。",
+   "who": "要让 AI 执行来路不明的代码",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "沙箱也有资源上限，重任务要调配额。",
+   "s": 15170,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "rocketride-org/rocketride-server",
+   "zh": "RocketRide",
+   "w": "开源的 AI 元框架，把工具、模型和数据源串起来。",
+   "who": "想把多套 AI 能力接成一条流水线",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "概念多，先跑通最小示例。",
+   "s": 19901,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "wanshuiyin/Auto-claude-code-research-in-sleep",
+   "zh": "睡眠科研",
+   "w": "睡觉时让 agent 自己跑实验和文献，早上看结果。",
+   "who": "科研任务多、想利用空闲算力",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "无人看管，务必设好预算和回滚。",
+   "s": 20585,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "google/skills",
+   "zh": "谷歌官方技能",
+   "w": "谷歌官方出的 Agent Skills，覆盖 Workspace、云和开发工具。",
+   "who": "用谷歌生态、想官方支持",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "部分技能需要谷歌云账号。",
+   "s": 25807,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "Vincentwei1021/video-shotcraft",
+   "zh": "视频分镜",
+   "w": "把一段文字变成带镜头语言的分镜脚本和画面。",
+   "who": "做短视频、需要分镜",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "出的是脚本和提示词，成片还得自己剪。",
+   "s": 25835,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "modelcontextprotocol/python-sdk",
+   "zh": "MCP Python SDK",
+   "w": "写 MCP 服务器的官方 Python 库。",
+   "who": "想用 Python 做 MCP 工具",
+   "p": [
+    "mcp"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "协议在演进，注意对齐版本。",
+   "s": 25092,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "modelcontextprotocol/modelcontextprotocol",
+   "zh": "MCP 规范",
+   "w": "MCP 协议的官方规范文档。",
+   "who": "要搞清楚 MCP 到底怎么通信",
+   "p": [
+    "mcp"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "是规范不是教程，配着 SDK 看更清楚。",
+   "s": 9872,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "mark3labs/mcp-go",
+   "zh": "MCP Go 实现",
+   "w": "Go 语言的 MCP 服务器实现库。",
+   "who": "用 Go 写 MCP 工具",
+   "p": [
+    "mcp"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "社区实现，跟进官方规范有延迟。",
+   "s": 9287,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "op7418/Humanizer-zh",
+   "zh": "中文去 AI 味",
+   "w": "把 AI 写的文字改得像人写的，去掉机械腔调。",
+   "who": "AI 写的稿子一眼假",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "改完仍要自己读一遍，别整段照发。",
+   "s": 24581,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ibelick/ui-skills",
+   "zh": "设计工程技能",
+   "w": "给设计工程师用的技能：组件、动效、排版规范。",
+   "who": "做前端又想保持设计品质",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "偏现代 Web 审美，后台系统不适用。",
+   "s": 11966,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "mobile-next/mobile-mcp",
+   "zh": "手机 MCP",
+   "w": "让 AI 直接操作 iOS 和安卓真机或模拟器。",
+   "who": "要做 App 自动化测试",
+   "p": [
+    "mcp"
+   ],
+   "u": "debug",
+   "h": "mcp",
+   "x": "操作真机会改动设备状态。",
+   "s": 11197,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "mcp-use/mcp-use",
+   "zh": "全栈 MCP 框架",
+   "w": "一套框架同时写 MCP 服务端和客户端。",
+   "who": "要快速搭一个 MCP 应用",
+   "p": [
+    "mcp"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "抽象层多，出问题要往下翻。",
+   "s": 11058,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "tadata-org/fastapi_mcp",
+   "zh": "FastAPI 转 MCP",
+   "w": "把已有的 FastAPI 接口直接暴露成 MCP 工具。",
+   "who": "后端已有 API、想给 AI 调用",
+   "p": [
+    "mcp"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "暴露前先确认接口鉴权，别把内部接口开出去。",
+   "s": 12037,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "zubair-trabzada/geo-seo-claude",
+   "zh": "GEO SEO 技能",
+   "w": "面向生成式搜索的 SEO 技能：让内容更容易被 AI 引用。",
+   "who": "做内容站、想被 AI 搜索收录",
+   "p": [
+    "cc"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "GEO 还是新领域，方法在快速变。",
+   "s": 12198,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+   "zh": "SEO 审计技能",
+   "w": "SEO 体检、关键词研究和竞品分析技能包。",
+   "who": "独立站要定期做 SEO 检查",
+   "p": [
+    "mcp"
+   ],
+   "u": "research",
+   "h": "mcp",
+   "x": "抓取第三方站点注意频率和条款。",
+   "s": 11760,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "AgriciDaniel/claude-ads",
+   "zh": "广告投放技能",
+   "w": "付费投放的运营技能：账户结构、出价、素材诊断。",
+   "who": "投广告、想有人帮看账户",
+   "p": [
+    "cc"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "涉及花钱的建议，务必自己复核再执行。",
+   "s": 11634,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Ryze-AI-Adgent/marketing-engineering-skills",
+   "zh": "营销工程技能",
+   "w": "49 个营销相关技能，覆盖调研到投放。",
+   "who": "做增长、需要成体系的打法",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "偏欧美渠道，国内平台要换算。",
+   "s": 9270,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ScrapeCreators/social-media-research-skills",
+   "zh": "社媒研究技能",
+   "w": "抓取和分析社媒内容的技能包。",
+   "who": "做选题研究、要看全网讨论",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "平台条款限制多，别大规模抓。",
+   "s": 9067,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "zenstory-ai/oh-story-claudecode",
+   "zh": "网文写作",
+   "w": "网文生产技能包：扫榜、拆文、大纲、伏笔追踪。",
+   "who": "写连载、要保持节奏",
+   "p": [
+    "cc"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "拆文容易同质化，别照搬别人的骨架。",
+   "s": 9249,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "kaomei/stickman-video-director",
+   "zh": "火柴人视频",
+   "w": "生成火柴人风格的讲解视频。",
+   "who": "做知识科普、要低成本动画",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "风格单一，适合讲解不适合叙事。",
+   "s": 10564,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "patch-gg/pixelfx",
+   "zh": "像素特效",
+   "w": "244 种像素风特效，每个都是独立小片段。",
+   "who": "做像素游戏或复古视觉",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "需要自己拼接到项目里。",
+   "s": 11892,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Jakeschincariol/replica-skill",
+   "zh": "复刻 App",
+   "w": "十一个技能，把任意 App 的界面复刻成可运行代码。",
+   "who": "想快速搭一个类似产品的原型",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "复刻界面可以，直接抄别人的品牌和内容有风险。",
+   "s": 11836,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "anbeime/skill",
+   "zh": "中文技能商店",
+   "w": "中文技能包合集，覆盖文档、创作和编程。",
+   "who": "想找中文可用的现成技能",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "商店类索引，装前看维护情况。",
+   "s": 10300,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "alchaincyf/zhangxuefeng-skill",
+   "zh": "张雪峰思维",
+   "w": "把升学规划和职业选择的思路做成可调用技能。",
+   "who": "填志愿、做职业规划没头绪",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "建议参考，最终决策要结合自己情况。",
+   "s": 10886,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "WenyuChiou/awesome-agentic-ai-zh",
+   "zh": "中文 Agentic 路线",
+   "w": "三语整理的 Agent 学习路线和资源。",
+   "who": "想系统学 agent 但不知从哪起",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "路线偏长，挑一条主线走完再扩展。",
+   "s": 9206,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ai-boost/awesome-prompts",
+   "zh": "提示词精选",
+   "w": "按场景整理的提示词、框架和论文索引。",
+   "who": "写提示词缺参考",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "论文部分是英文，按需取。",
+   "s": 9408,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "rockbenben/ChatGPT-Shortcut",
+   "zh": "提示词快捷库",
+   "w": "可搜索的提示词库，中文为主。",
+   "who": "不想每次从零写提示词",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "list",
+   "x": "通用模板，专业场景要自己补约束。",
+   "s": 9018,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "EmbraceAGI/awesome-chatgpt-zh",
+   "zh": "中文 ChatGPT 指南",
+   "w": "中文调教指南、指令合集和应用开发资料。",
+   "who": "刚上手、想快速摸清用法",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "部分内容早于新模型，注意时效。",
+   "s": 11915,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "LouisShark/chatgpt_system_prompt",
+   "zh": "系统提示词合集",
+   "w": "收集各类 GPT 的系统提示词和变体写法。",
+   "who": "想学系统提示词怎么设计",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "其中不少是从产品里扒出的，仅供学习。",
+   "s": 10875,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ZeroLu/awesome-nanobanana-pro",
+   "zh": "生图清单",
+   "w": "生图模型的精选案例与提示词索引。",
+   "who": "找生图灵感",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "list",
+   "x": "模型版本更新快，老案例可能不复现。",
+   "s": 10434,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "YouMind-OpenLab/awesome-gpt-image-2",
+   "zh": "GPT Image 提示词",
+   "w": "大量生图提示词，中英对照。",
+   "who": "用生图模型做设计",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "list",
+   "x": "注意版权，别直接商用他人作品风格。",
+   "s": 10374,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Evolink-AI/awesome-gpt-image-2-API-Prompts",
+   "zh": "生图 API 提示词",
+   "w": "面向 API 调用的生图提示词与参数组合。",
+   "who": "要批量调 API 出图",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "list",
+   "x": "参数绑模型版本，换模型要重调。",
+   "s": 17459,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "trimstray/test-your-sysadmin-skills",
+   "zh": "运维自测题",
+   "w": "Linux 运维知识自测题库，按难度分级。",
+   "who": "想检验自己运维水平",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "题老但基础部分依然有效。",
+   "s": 11914,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "cobusgreyling/loop-engineering",
+   "zh": "Agent 循环模式",
+   "w": "讲 agent 循环怎么设计的模式与起手模板。",
+   "who": "自己写 agent、总卡在循环上",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "偏方法论，落地要自己写代码。",
+   "s": 11896,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "microsoft/promptflow",
+   "zh": "PromptFlow",
+   "w": "微软的提示词流程工具，从原型到评测一条龙。",
+   "who": "要把提示词当工程管起来",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "概念较重，小项目用不上。",
+   "s": 11288,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "Arize-ai/phoenix",
+   "zh": "AI 可观测",
+   "w": "追踪和评测 LLM 应用的调用链路。",
+   "who": "线上 AI 应用出了问题查不到原因",
+   "p": [
+    "any"
+   ],
+   "u": "debug",
+   "h": "tool",
+   "x": "要接入自己的应用才有数据。",
+   "s": 12584,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "comet-ml/opik",
+   "zh": "LLM 评测",
+   "w": "调试、评估和监控 LLM 应用的平台。",
+   "who": "要系统性对比不同提示词效果",
+   "p": [
+    "any"
+   ],
+   "u": "review",
+   "h": "tool",
+   "x": "评测集要自己建，通用指标参考有限。",
+   "s": 23588,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "letta-ai/letta",
+   "zh": "有状态 Agent",
+   "w": "带长期记忆和状态的 agent 平台。",
+   "who": "要做能记住用户的助手",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "状态管理复杂，先想清楚存什么。",
+   "s": 25683,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "emcie-co/parlant",
+   "zh": "Parlant 客服",
+   "w": "做可控客服 agent 的框架，行为有边界。",
+   "who": "要把客服机器人做稳",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "规则写细了才好用，前期投入不小。",
+   "s": 18389,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "opensandbox-group/OpenSandbox",
+   "zh": "沙箱运行时",
+   "w": "给 agent 用的安全执行环境，隔离文件与网络。",
+   "who": "要让 AI 跑不信任的代码",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "隔离越严格，能做的事越少。",
+   "s": 18252,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "lexmount/moli",
+   "zh": "Moli 浏览器",
+   "w": "给 agent 用的轻量无头浏览器。",
+   "who": "要稳定批量操作网页",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "复杂前端页面仍可能渲染不全。",
+   "s": 24996,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "nanobrowser/nanobrowser",
+   "zh": "Nanobrowser",
+   "w": "浏览器里的开源网页自动化 agent。",
+   "who": "想让 AI 替自己在网页上操作",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "用你的浏览器登录态，注意权限。",
+   "s": 14509,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "vercel-labs/skills",
+   "zh": "Skills 工具",
+   "w": "一条 npx 命令安装和管理 agent 技能。",
+   "who": "不想手工往目录里拷文件",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "会往项目里写文件，先看清它动了什么。",
+   "s": 42856,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "vercel-labs/agent-skills",
+   "zh": "Vercel 技能集",
+   "w": "Vercel 官方整理的 agent 技能合集，偏前端与部署。",
+   "who": "用 Vercel 部署、想让 AI 懂这套流程",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "和 Vercel 平台绑定较深。",
+   "s": 35676,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "vercel-labs/agent-browser",
+   "zh": "浏览器 CLI",
+   "w": "给 agent 用的浏览器自动化命令行工具。",
+   "who": "要在脚本里稳定操作网页",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "复杂页面仍要看渲染是否完整。",
+   "s": 55887,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "agentskills/agentskills",
+   "zh": "Agent Skills 规范",
+   "w": "技能文件长什么样、怎么被发现的官方说明。",
+   "who": "想自己写一个规范的技能",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "是规范，不是现成技能。",
+   "s": 28005,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "cloudflare/security-audit-skill",
+   "zh": "安全审计技能",
+   "w": "多阶段安全审计流程，按检查项逐层过。",
+   "who": "上线前想把安全过一遍",
+   "p": [
+    "any"
+   ],
+   "u": "review",
+   "h": "skill-dir",
+   "x": "偏防御检查，别当渗透工具。",
+   "s": 83380,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "HKUDS/CLI-Anything",
+   "zh": "万物变 CLI",
+   "w": "把各种软件包装成 agent 能直接调的命令。",
+   "who": "想让自己常用的软件被 AI 操作",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "封装质量取决于原软件是否有接口。",
+   "s": 71999,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "Yuan1z0825/nature-skills",
+   "zh": "Nature 科研技能",
+   "w": "按 Nature 论文的表达和制图规范写科研内容。",
+   "who": "投顶刊、需要规范表达",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "skill-dir",
+   "x": "格式合规不等于内容过关。",
+   "s": 56607,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "THU-MAIC/OpenMAIC",
+   "zh": "多智能体课堂",
+   "w": "多个 agent 分工上课、答疑和出练习。",
+   "who": "想做个性化教学场景",
+   "p": [
+    "any"
+   ],
+   "u": "research",
+   "h": "tool",
+   "x": "课堂节奏仍要人来控。",
+   "s": 46296,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "rohitg00/agentmemory",
+   "zh": "编码记忆",
+   "w": "给编码 agent 的持久记忆，记住项目里的约定。",
+   "who": "同一项目反复交代背景",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "记忆过时会误导，改架构后要清。",
+   "s": 30831,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "phuryn/pm-skills",
+   "zh": "产品经理技能集",
+   "w": "一百多个产品经理向技能：需求、优先级、评审。",
+   "who": "做产品、想把流程标准化",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "skill-dir",
+   "x": "框架偏欧美团队，按自己流程改。",
+   "s": 28632,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "OthmanAdi/planning-with-files",
+   "zh": "文件式计划",
+   "w": "把计划写成文件，agent 每步都对着文件推进。",
+   "who": "长任务老是跑偏",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "skill-dir",
+   "x": "计划文件要跟着改，否则会越走越偏。",
+   "s": 28445,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "titanwings/distilly",
+   "zh": "思维蒸馏",
+   "w": "把一个人怎么想问题提炼成可复用的技能。",
+   "who": "想学某位高手的判断方式",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "skill-dir",
+   "x": "素材不足时提炼出来的会很空。",
+   "s": 27075,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "walkinglabs/learn-harness-engineering",
+   "zh": "Harness 工程课",
+   "w": "从零讲清 agent harness 怎么搭，配可跑代码。",
+   "who": "想自己写一个 agent 运行时",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "偏工程细节，先会写代码再来看。",
+   "s": 27028,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "alirezarezvani/claude-skills",
+   "zh": "410 技能包",
+   "w": "四百多个 Claude 技能与插件的合集。",
+   "who": "想一次拿到大量现成技能",
+   "p": [
+    "cc"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "数量大质量参差，按需挑。",
+   "s": 31081,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "wheresryan22/anatomy",
+   "zh": "解剖图技能",
+   "w": "生成可交互的人体解剖示意图。",
+   "who": "做医学内容或科普",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "示意图不能当医学依据。",
+   "s": 30874,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "zarazhangrui/frontend-slides",
+   "zh": "网页幻灯片",
+   "w": "用代码生成可交互的网页版幻灯片。",
+   "who": "要做能在浏览器里翻页的演示",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "复杂排版仍要手工调。",
+   "s": 34107,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "AgriciDaniel/claude-obsidian",
+   "zh": "Obsidian 第二大脑",
+   "w": "让 AI 自动整理 Obsidian 笔记，形成知识网络。",
+   "who": "笔记越记越乱",
+   "p": [
+    "cc"
+   ],
+   "u": "memory",
+   "h": "skill-dir",
+   "x": "自动重构会改你的目录结构，先备份。",
+   "s": 17038,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "eugeniughelbur/obsidian-second-brain",
+   "zh": "笔记长期记忆",
+   "w": "把 Obsidian 笔记当 agent 的长期记忆用。",
+   "who": "想让 AI 记住自己积累的笔记",
+   "p": [
+    "cc",
+    "codex"
+   ],
+   "u": "memory",
+   "h": "skill-dir",
+   "x": "笔记里有隐私的话，注意分享边界。",
+   "s": 5613,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "VoltAgent/awesome-codex-subagents",
+   "zh": "Codex 子代理集",
+   "w": "130 多个专用子代理，按任务分派。",
+   "who": "想把大任务拆给不同专长代理",
+   "p": [
+    "codex"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "子代理越多，调度成本越高。",
+   "s": 6618,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ciembor/agent-rules-books",
+   "zh": "AGENTS 规则库",
+   "w": "按技术栈整理的 AGENTS.md 规则集。",
+   "who": "想给 AI 立一套工程规矩",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "规则之间可能冲突，别全量套。",
+   "s": 3464,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "PrefectHQ/fastmcp",
+   "zh": "FastMCP",
+   "w": "用 Python 快速写 MCP 服务器，写法接近 FastAPI。",
+   "who": "要自己做一个 MCP 工具",
+   "p": [
+    "mcp"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "抽象方便但出问题仍需懂协议。",
+   "s": 28907,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "awslabs/mcp",
+   "zh": "AWS MCP 集",
+   "w": "AWS 官方的 MCP 服务器合集，覆盖常见云服务。",
+   "who": "在 AWS 上跑服务、想让 AI 帮忙运维",
+   "p": [
+    "mcp"
+   ],
+   "u": "tool",
+   "h": "mcp",
+   "x": "权限一定要收窄，别用管理员密钥。",
+   "s": 10008,
+   "d": "",
+   "src": "bigco"
+  },
+  {
+   "n": "modelcontextprotocol/registry",
+   "zh": "MCP 注册表",
+   "w": "社区维护的 MCP 服务器索引服务。",
+   "who": "想找可用的 MCP 服务器",
+   "p": [
+    "mcp"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "收录不代表安全，装前看清权限。",
+   "s": 7545,
+   "d": "",
+   "src": "official"
+  },
+  {
+   "n": "Portkey-AI/gateway",
+   "zh": "AI 网关",
+   "w": "统一多家模型接口，带限流、缓存和回退。",
+   "who": "线上服务要稳定调用多家模型",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "多一层转发，排查问题要多看一层日志。",
+   "s": 13491,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "archestra-ai/archestra",
+   "zh": "企业 AI 平台",
+   "w": "带护栏和审计的企业级 agent 平台，集 MCP 工具。",
+   "who": "公司内部要合规地用 AI",
+   "p": [
+    "mcp"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "部署和权限配置门槛不低。",
+   "s": 4476,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "FlorianBruniaux/claude-code-ultimate-guide",
+   "zh": "Claude Code 全书",
+   "w": "从安装到进阶用法的完整指南。",
+   "who": "用了很久但只会基础对话",
+   "p": [
+    "cc"
+   ],
+   "u": "list",
+   "h": "list",
+   "x": "篇幅长，按目录挑着看。",
+   "s": 7653,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "winfunc/opcode",
+   "zh": "Claude Code 界面",
+   "w": "给 Claude Code 套一个图形界面，看得见会话和文件改动。",
+   "who": "不习惯纯命令行操作",
+   "p": [
+    "cc"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "GUI 层出问题时仍要回命令行排查。",
+   "s": 22495,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "snarktank/ralph",
+   "zh": "自主循环",
+   "w": "让 agent 自己循环干活直到任务完成。",
+   "who": "有明确目标、想让它自己啃",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "务必设预算上限，否则会一直烧。",
+   "s": 22435,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "kortix-ai/CompanyOS",
+   "zh": "公司操作系统",
+   "w": "把公司流程拆成 agent 能执行的模块。",
+   "who": "想用 AI 跑一部分公司运营",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "流程没梳理清就上，只会更乱。",
+   "s": 20873,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "danielmiessler/LifeOS",
+   "zh": "人生系统",
+   "w": "把目标、习惯和复盘做成一套 AI 驱动的系统。",
+   "who": "想有条理地推进个人目标",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "容易变成又一个记了就忘的工具。",
+   "s": 20849,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "earendil-works/pi",
+   "zh": "Pi 工具包",
+   "w": "统一的模型接口加 agent 循环，方便自己拼。",
+   "who": "想从零搭自己的 agent",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "是积木不是成品，要自己组装。",
+   "s": 126255,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "openinterpreter/openinterpreter",
+   "zh": "开源解释器",
+   "w": "让模型直接在你电脑上执行代码完成任务。",
+   "who": "想让 AI 直接动手而不是只给建议",
+   "p": [
+    "any"
+   ],
+   "u": "code",
+   "h": "tool",
+   "x": "执行前务必看清它要跑什么。",
+   "s": 69039,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "abhigyanpatwari/GitNexus",
+   "zh": "代码索引",
+   "w": "不用服务器就能建代码知识索引，给 agent 查。",
+   "who": "大仓库里 AI 老是找不到东西",
+   "p": [
+    "any"
+   ],
+   "u": "debug",
+   "h": "tool",
+   "x": "索引要随代码更新。",
+   "s": 49107,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "colbymchenry/codegraph",
+   "zh": "代码图谱",
+   "w": "预建代码知识图谱，改代码时自动同步。",
+   "who": "要让 AI 理解跨文件调用关系",
+   "p": [
+    "any"
+   ],
+   "u": "debug",
+   "h": "tool",
+   "x": "超大仓库首次建图较慢。",
+   "s": 79854,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "tinyhumansai/openhuman",
+   "zh": "轻量助手",
+   "w": "主打快和省的开源个人助手，跑在本地。",
+   "who": "想要常驻但不想烧太多额度",
+   "p": [
+    "any"
+   ],
+   "u": "tool",
+   "h": "tool",
+   "x": "轻量意味着能力有取舍。",
+   "s": 43081,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "screenpipe/screenpipe",
+   "zh": "屏幕记忆",
+   "w": "记录你屏幕上的内容，需要时按关键词找回来。",
+   "who": "经常想起看过但找不到",
+   "p": [
+    "any"
+   ],
+   "u": "memory",
+   "h": "tool",
+   "x": "全程录屏涉及隐私，先想清楚再开。",
+   "s": 22710,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "pranshuparmar/witr",
+   "zh": "进程溯源",
+   "w": "查某个进程或端口是谁起的、为什么在跑。",
+   "who": "机器上莫名多了进程",
+   "p": [
+    "any"
+   ],
+   "u": "debug",
+   "h": "tool",
+   "x": "只读排查，不改系统状态。",
+   "s": 23579,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "VoltAgent/awesome-design-md",
+   "zh": "DESIGN.md 合集",
+   "w": "拆解知名品牌设计系统的 DESIGN.md 写法。",
+   "who": "想让 AI 按品牌规范出界面",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "skill-dir",
+   "x": "参考的是别人的规范，别直接商用。",
+   "s": 137516,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "nexu-io/open-design",
+   "zh": "协作设计",
+   "w": "多人协作的 AI 设计工作区。",
+   "who": "团队一起改设计稿",
+   "p": [
+    "any"
+   ],
+   "u": "design",
+   "h": "tool",
+   "x": "协作冲突要定规则。",
+   "s": 111567,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "michael-denyer/pstack-claude",
+   "zh": "多平台规则包",
+   "w": "一套兼容多个编码工具的规则配置。",
+   "who": "在几个工具间来回切换",
+   "p": [
+    "any"
+   ],
+   "u": "list",
+   "h": "skill-dir",
+   "x": "兼容多平台意味着每边都只能到及格线。",
+   "s": 5384,
+   "d": "",
+   "src": "community"
+  },
+  {
+   "n": "ai-job-search-dev/ai-job-search",
+   "zh": "本地求职",
+   "w": "在本机跑的求职助手：筛岗位、改简历。",
+   "who": "海投效率低、想按匹配度来",
+   "p": [
+    "any"
+   ],
+   "u": "docs",
+   "h": "tool",
+   "x": "投递前一定自己复核，别盲投。",
+   "s": 75109,
+   "d": "",
+   "src": "community"
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java 面试指南 - 八级甲的GitHub中文站</title>
+<meta name="description" content="中文 Java 后端面试知识体系，从基础到分布式">
+<link rel="canonical" href="https://victory6558.github.io/github-cn-finder/p/Snailclimb-JavaGuide.html">
+<link rel="icon" href="https://victory6558.github.io/github-cn-finder/icon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Java 面试指南", "description": "中文 Java 后端面试知识体系，从基础到分布式", "url": "https://github.com/Snailclimb/JavaGuide", "applicationCategory": "学编程", "inLanguage": "zh-CN"}</script>
+<meta property="og:site_name" content="八级甲的GitHub中文站">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Java 面试指南（Snailclimb/JavaGuide）- 八级甲的GitHub中文站">
+<meta property="og:description" content="中文 Java 后端面试知识体系，从基础到分布式">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/victory6558/github-cn-finder@main/og-cover.png">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<style>
+:root{--bg:#000;--card:#1c1c1e;--card2:#2c2c2e;--text:#f5f5f7;--text2:#98989d;--border:rgba(255,255,255,.12);--accent:#0a84ff;--star:#ffd60a;--fill:rgba(120,120,128,.28);--hairline:rgba(255,255,255,.09);--nav:rgba(0,0,0,.72)}
+/* 苹果设计层 v2.0：子页没有主题开关，跟随系统偏好 */
+@media (prefers-color-scheme: light){:root{--bg:#f5f5f7;--card:#fff;--card2:#fafafc;--text:#1d1d1f;--text2:#6e6e73;--border:rgba(0,0,0,.10);--accent:#0071e3;--star:#ff9500;--fill:rgba(120,120,128,.14);--hairline:rgba(0,0,0,.07);--nav:rgba(255,255,255,.72)}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7;padding:0 0 40px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.site-head{background:var(--card);border-bottom:1px solid var(--border);padding:12px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:10}
+.site-head .logo{font-weight:700;font-size:15px}
+.site-head .back{margin-left:auto;font-size:13px;color:var(--text2)}
+.container{max-width:760px;margin:0 auto;padding:24px 16px}
+h1{font-size:24px;line-height:1.4;margin-bottom:4px}
+h1 .en{color:var(--text2);font-size:14px;font-weight:400}
+.meta-row{color:var(--text2);font-size:13px;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:8px}
+.meta-row .tag{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:2px 10px}
+.meta-row .star{color:var(--star)}
+.desc{font-size:15px;margin:0 0 18px}
+.detail{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;font-size:13.5px;white-space:pre-wrap;margin-bottom:18px}
+.detail-tip{font-size:12px;color:var(--text2);margin-top:8px;padding-top:6px;border-top:1px dashed var(--border)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;padding:10px 18px;border-radius:10px;font-size:14px}
+.btn.ghost{background:var(--card);color:var(--accent);border:1px solid var(--accent)}
+.foot-note{font-size:12px;color:var(--text2);border-top:1px dashed var(--border);padding-top:12px;margin-top:24px}
+footer{text-align:center;font-size:12px;color:var(--text2);margin-top:32px}
+.list-item{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed var(--border)}
+.list-item .nm{font-weight:600;font-size:14.5px}
+.list-item .ds{color:var(--text2);font-size:13px;flex:1}
+.list-item .st{color:var(--star);font-size:12px;white-space:nowrap}
+.related{margin:22px 0 4px;border-top:1px dashed var(--border);padding-top:16px}
+.related h2{font-size:16px;margin-bottom:8px}
+.related .list-item{padding:7px 0}
+.related-more{display:inline-block;margin-top:8px;font-size:13px}
+/* v1.33.3：搜索落地页的回站入口——从搜索引擎进来的人只看一页就走 */
+/* v1.38.3：项目数据块（服务端渲染，爬虫也能看到真实数字） */
+.stats{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin:0 0 18px}
+.stats h2{font-size:15px;margin:0 0 12px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 8px}
+.stat-grid>div{text-align:center}
+.stat-grid b{display:block;font-size:16px;color:var(--text);font-weight:700}
+.stat-grid span{font-size:11.5px;color:var(--text2)}
+.stats .note{font-size:11.5px;color:var(--text2);margin:12px 0 0;line-height:1.6}
+.site-promo{margin:22px 0 6px;padding:14px 16px;background:var(--card);border:1px solid var(--border);
+  border-left:3px solid var(--accent);border-radius:10px}
+.site-promo .sp-title{font-size:14.5px;font-weight:700;margin-bottom:6px}
+.site-promo .sp-desc{font-size:13px;color:var(--text2);line-height:1.7;margin-bottom:10px}
+.site-promo .sp-links{display:flex;flex-wrap:wrap;gap:8px}
+.site-promo .sp-btn{font-size:13px;padding:7px 12px;border-radius:999px;text-decoration:none;
+  background:var(--accent);color:#fff;white-space:nowrap}
+.site-promo .sp-btn.ghost{background:#21262d;color:var(--text);border:1px solid var(--border)}
+.docs{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;margin:18px 0}
+.docs h2{font-size:16px;margin-bottom:10px}
+.docs .blk{margin-bottom:12px}
+.docs .blk:last-of-type{margin-bottom:0}
+.docs .lbl{font-size:12px;color:var(--text2);font-weight:600;margin-bottom:4px}
+.docs p{font-size:13.5px}
+.docs ul,.docs ol{padding-left:20px;font-size:13.5px}
+.docs li{margin:3px 0}
+.docs code{background:#1f2630;border:1px solid var(--border);border-radius:5px;padding:1px 6px;font-family:Consolas,Monaco,monospace;font-size:12.5px;color:#7ee787}
+.docs .foot{font-size:12px;color:var(--text2);border-top:1px dashed var(--border);padding-top:8px;margin-top:8px}
+/* ---------- 苹果设计层 v2.0（覆盖上面所有组件，不动类名） ---------- */
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;letter-spacing:-.011em;line-height:1.65;padding:0 0 48px;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Segoe UI Variable Text","Segoe UI","Microsoft YaHei",sans-serif}
+.site-head{background:var(--nav);border-bottom:.5px solid var(--hairline);
+  -webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);padding:12px 20px}
+.site-head .logo{font-weight:600;font-size:15px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
+.site-head .logo-img{width:24px;height:24px;object-fit:contain;display:block;flex:0 0 auto}
+.site-head .back{font-size:13px;color:var(--accent)}
+.container{max-width:720px;padding:28px 20px}
+h1{font-size:27px;line-height:1.25;font-weight:700;letter-spacing:-.032em;margin-bottom:6px}
+h1 .en{font-size:13.5px;font-weight:400;color:var(--text2);letter-spacing:0}
+.meta-row{font-size:12.5px;gap:8px;margin:10px 0 20px}
+.meta-row .tag{background:var(--fill);border:none;border-radius:999px;padding:4px 11px;font-weight:500}
+.desc{font-size:15.5px;line-height:1.7;margin:0 0 22px;letter-spacing:-.005em}
+.detail{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:18px 20px;font-size:14px;line-height:1.75}
+.detail-tip{border-top:.5px solid var(--hairline);padding-top:10px;margin-top:12px;font-size:12px}
+.btn{background:var(--accent);color:#fff;border-radius:14px;padding:11px 20px;font-size:14px;font-weight:600;letter-spacing:-.01em}
+.btn.ghost{background:var(--fill);color:var(--text);border:none}
+.btn:active{opacity:.75}
+.foot-note{border-top:.5px solid var(--hairline);padding-top:14px;margin-top:28px;font-size:12px}
+.list-item{border-bottom:.5px solid var(--hairline);padding:12px 0;gap:12px}
+.list-item .nm{font-size:14.5px;font-weight:600;letter-spacing:-.015em}
+.list-item .ds{font-size:13px;line-height:1.55}
+.list-item .st{font-size:12px;font-weight:500}
+.related{border-top:.5px solid var(--hairline);padding-top:18px;margin:26px 0 4px}
+.related h2{font-size:16px;font-weight:600;letter-spacing:-.02em}
+.stats{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:16px 18px;margin:0 0 20px}
+.stats h2{font-size:14px;font-weight:600;letter-spacing:-.01em;margin-bottom:14px}
+.stat-grid b{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.stat-grid span{font-size:11.5px}
+.site-promo{background:var(--card);border:.5px solid var(--hairline);border-left-width:.5px;border-radius:18px;padding:16px 18px;margin:24px 0 6px}
+.site-promo .sp-title{font-size:14.5px;font-weight:600;letter-spacing:-.015em}
+.site-promo .sp-btn{background:var(--accent);border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:500}
+.site-promo .sp-btn.ghost{background:var(--fill);color:var(--text);border:none}
+.docs{background:var(--card);border:.5px solid var(--hairline);border-radius:18px;padding:18px 20px}
+.docs h2{font-size:15.5px;font-weight:600;letter-spacing:-.02em}
+.docs code{background:var(--fill);border:none;border-radius:7px;color:var(--text);font-size:12.5px;padding:2px 7px}
+.foot-note,.detail-tip,.related,.docs .foot{border-style:solid;border-width:.5px 0 0 0}
+footer{font-size:12px;color:var(--text2);margin-top:36px}
+
+</style>
+<!-- 百度统计（v1.22）：全站访问统计；v1.38.3 起与首页一致——只在正式域名、非自动化浏览器上报 -->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  // 之前只给首页加了防护，项目页 / 清单页是全裸的：本地预览、自动化访问都会被记进报表
+  if(["victory6558.github.io"].indexOf(location.hostname) === -1) return;
+  if(navigator.webdriver) return;
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?d5056cee7f456be4851294452cc1e765";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</head>
+<body>
+<header class="site-head">
+  <span class="logo"><img class="logo-img" src="../logo-mark.png" alt="">八级甲的GitHub中文站</span>
+  <a class="back" href="../index.html">← 回首页看全部项目</a>
+</header>
+<main class="container">
+  <h1>Java 面试指南 <span class="en">Snailclimb/JavaGuide</span></h1>
+  <div class="meta-row"><span class="tag">学编程</span> · <span class="tag">JavaScript</span> · <span class="star">⭐ 159,826 星标</span></div>
+  <p class="desc">中文 Java 后端面试知识体系，从基础到分布式</p>
+  
+  <section class="detail">🎯应用场景：准备 Java 后端面试，知识点散在各处。
+✨主要功能：中文知识体系；从基础到分布式；附常见面试题。
+💻适用平台：网页。
+🛠怎么用起来：按模块顺序过，重点看自己薄弱的章节。</section>
+  <div class="links">
+    <a class="btn" href="https://github.com/Snailclimb/JavaGuide" target="_blank" rel="noopener">去 GitHub 查看 ↗</a>
+    
+  </div>
+  
+  
+  <section class="related"><h2>📚 相关项目（学编程）</h2><div class="list-item"><span class="nm"><a href="https://victory6558.github.io/github-cn-finder/p/codecrafters-io-build-your-own-x.html">手把手造轮子</a></span><span class="st">⭐ 556,507</span></div><div class="list-item"><span class="nm"><a href="https://victory6558.github.io/github-cn-finder/p/sindresorhus-awesome.html">Awesome 总索引</a></span><span class="st">⭐ 549,296</span></div><div class="list-item"><span class="nm"><a href="https://victory6558.github.io/github-cn-finder/p/public-apis-public-apis.html">Public APIs 接口大全</a></span><span class="st">⭐ 492,498</span></div><div class="list-item"><span class="nm"><a href="https://victory6558.github.io/github-cn-finder/p/freeCodeCamp-freeCodeCamp.html">freeCodeCamp 编程学习</a></span><span class="st">⭐ 458,007</span></div><div class="list-item"><span class="nm"><a href="https://victory6558.github.io/github-cn-finder/p/EbookFoundation-free-programming-books.html">免费编程书大全</a></span><span class="st">⭐ 400,233</span></div><a class="related-more" href="https://victory6558.github.io/github-cn-finder/list.html">查看全部 →</a></section>
+  <section class="site-promo"><div class="sp-title">这一页来自「八级甲的GitHub中文站」</div><div class="sp-desc">收录了 499 个开源项目，每个都有这种中文四段说明（应用场景 / 主要功能 / 适用平台 / 怎么用起来），按分类和人群筛，不用懂英文。</div><div class="sp-links"><a class="sp-btn" href="https://victory6558.github.io/github-cn-finder/?cat=%E5%AD%A6%E7%BC%96%E7%A8%8B">看「学编程」分类的更多项目 →</a><a class="sp-btn ghost" href="https://victory6558.github.io/github-cn-finder/">回首页逛逛</a><a class="sp-btn ghost" href="https://victory6558.github.io/github-cn-finder/list.html">查看全部 499 个 →</a></div></section>
+  <div class="foot-note">💡 说明：中文介绍与星标数据由「八级甲的GitHub中文站」人工整理与自动采集，仅供学习参考；安装/使用请以项目官方文档为准。</div>
+</main>
+<footer>© 八级甲的GitHub中文站 · <a href="../index.html">返回全部精选</a></footer>
+<script>(function(){var k="snailclimb/javaguide";var s=document.querySelector(".star");if(!s)return;fetch("https://victory6558.github.io/github-cn-finder/repos.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.repos||!d.repos[k])return;var e=d.repos[k];if(typeof e.s!=="number")return;s.textContent="⭐ "+e.s.toLocaleString("en-US")+" 星标";var dt=new Date(d.updated);if(isNaN(dt))return;var t=dt.toLocaleString("zh-CN",{hour12:false});s.title="数据截至 "+t;var u=document.createElement("span");u.style.cssText="font-size:11px;color:#8b949e;font-weight:400";u.textContent=" · 数据截至 "+t;s.appendChild(u);}).catch(function(){});})();</script>
+</body>
+</html>
